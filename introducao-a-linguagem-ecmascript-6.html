@@ -18,7 +18,7 @@
         <link rel="prev" href="index.html">
       
       
-        <link rel="next" href="configurar-um-ambiente-de-desenvolvimento.html">
+        <link rel="next" href="instalacao-de-um-ambiente-de-trabalho.html">
       
       
         
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -340,14 +342,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurar-um-ambiente-de-desenvolvimento.html" class="md-nav__link">
+      <a href="instalacao-de-um-ambiente-de-trabalho.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configurar um ambiente de desenvolvimento
+    2. Instalação de um ambiente de trabalho
   
 
     
@@ -367,14 +369,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nocoes-basicas-de-javascript.html" class="md-nav__link">
+      <a href="os-fundamentos-do-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Noções básicas de JavaScript
+    3. Os fundamentos do JavaScript
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tabelas.html" class="md-nav__link">
+      <a href="as-tabelas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Tabelas
+    4. As tabelas
   
 
     
@@ -421,14 +423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="objetos-literais.html" class="md-nav__link">
+      <a href="os-objetos-literais.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Objetos literais
+    5. Os objetos literais
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strings.html" class="md-nav__link">
+      <a href="as-cadeias-de-caracteres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Strings
+    6. As cadeias de caracteres
   
 
     
@@ -556,14 +558,14 @@
   
   
     <li class="md-nav__item">
-      <a href="modulos-es6.html" class="md-nav__link">
+      <a href="os-modulos-es6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Módulos ES6
+    10. Os módulos ES6
   
 
     
@@ -610,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funcoes-http-do-javascript.html" class="md-nav__link">
+      <a href="as-funcoes-http-em-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Funções HTTP do JavaScript
+    12. As funções HTTP em JavaScript
   
 
     
@@ -637,14 +639,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classes.html" class="md-nav__link">
+      <a href="as-classes.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Classes
+    13. As classes
   
 
     
@@ -705,48 +707,47 @@
 
 
 <h1 id="1-introducao-a-linguagem-ecmascript-6">1. <span style="color: #365f91">Introdução à linguagem ECMASCRIPT 6</span></h1>
-<p>O PDF deste artigo está disponível |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQBIJee7jezaS6IVNLFGWvXsAR91L7UPtom3er2iZ-a_pRg?e=SXoI9u">AQUI</a>|.</p>
-<p>Os exemplos deste artigo estão disponíveis |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQAMy_zKvA8FSpjOjfzO60MYAe8B30jTpKWQJIt853Aq3ok?e=eFhUqP">AQUI</a>|.</p>
+<p>O PDF deste artigo está disponível |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQBIJee7jezaS6IVNLFGWvXsAR91L7UPtom3er2iZ-a_pRg?e=am4qJV">AQUI</a>|.</p>
+<p>Os exemplos deste artigo estão disponíveis |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQAMy_zKvA8FSpjOjfzO60MYAe8B30jTpKWQJIt853Aq3ok?e=GCh9bL">AQUI</a>|.</p>
 <p>Este documento faz parte de uma série de quatro artigos:</p>
 <ol>
-<li>[<a href="https://stahe.github.io/pt-php7-juillet-2019/"><u><span style="color: #0563c1">Introdução à linguagem PHP7 através de exemplos</span></u></a>];</li>
-</ol>
-<ol start="2">
-  <li>[<a href="https://stahe.github.io/pt-ecmascript6-oct-2019/"><u><span style="color: #0563c1">Introdução ao ECMASCRIPT 6 através de exemplos</span></u></a>]. <b>Este é o documento atual</b>;
+  <li>[<a href="https://stahe.github.io/pt-php7-juillet-2019/"><u><span style="color: #000080">Introdução à linguagem PHP7 através de exemplos (2019)</span></u></a>];
   </li>
-  <li>[<a href="https://stahe.github.io/pt-vuejs-oct-2019/"><u><span style="color: #0563c1">Introdução ao framework VUE.JS através de exemplos</span></u></a>];
+  <li>[<a href="https://stahe.github.io/pt-ecmascript6-oct-2019/"><u><span style="color: #000080">Introdução à linguagem ECMAScript 6 através de exemplos (2019)</span></u></a>]. <b>Este é o documento em questão</b>;
   </li>
-  <li>[<a href="https://stahe.github.io/pt-nuxtjs-dec-2019/"><u><span style="color: #0563c1">Introdução ao framework NUXT.JS através de exemplos</span></u></a>];
+  <li>[<a href="https://stahe.github.io/pt-vuejs-oct-2019/"><u><span style="color: #000080">Introdução ao framework VUE.JS através de exemplos (2019)</span></u></a>];
+  </li>
+  <li>[<a href="https://stahe.github.io/pt-nuxtjs-dec-2019/"><u><span style="color: #000080">Introdução ao framework NUXT.JS através de exemplos (2019)</span></u></a>];
   </li>
 </ol>
 
-<p>Todos estes são documentos para <strong>principiantes</strong>. Os artigos seguem uma sequência lógica, mas <strong>estão vagamente interligados</strong>:</p>
+<p>Todos estes são documentos para <strong>principiantes</strong>. Os artigos seguem uma sequência lógica, mas <strong>estão pouco interligados</strong>:</p>
 <ul>
-  <li>o documento [1] apresenta a linguagem PHP 7. Os leitores interessados apenas em PHP e não no JavaScript abordado nos artigos seguintes devem parar por aqui;
+  <li>o documento [1] apresenta a linguagem PHP 7. O leitor que esteja interessado apenas na linguagem PHP e não na linguagem JavaScript dos artigos seguintes irá parar por aqui;
   </li>
-  <li>Os documentos [2–4] têm como objetivo construir um cliente JavaScript para o servidor de cálculo de impostos desenvolvido no documento [1];
+  <li>os documentos [2-4] têm como objetivo criar um cliente JavaScript para o servidor de cálculo de impostos desenvolvido no documento [1];
   </li>
-  <li>As estruturas JavaScript [Vue.js] e [Nuxt.js] nos artigos 3 e 4 requerem conhecimento das versões mais recentes do ECMAScript, especificamente a versão 6. O documento [2] destina-se, portanto, a quem não está familiarizado com esta versão do JavaScript. Refere-se ao servidor de cálculo de impostos criado no documento [1]. Os leitores do [2] terão, por isso, por vezes, de consultar o documento [1];
+  <li>os frameworks JavaScript [vue.js] e [nuxt.js] dos artigos 3.º e 4.º exigem o conhecimento do JavaScript das últimas versões do ECMASCRIPT, nomeadamente as da versão 6. O documento [2] destina-se, portanto, a quem não conhece esta versão do JavaScript. Faz referência ao servidor de cálculo do imposto criado no documento [1]. O leitor do [2] terá, por vezes, de consultar o documento [1];
   </li>
-  <li>uma vez dominado o ECMASCRIPT 6, podemos avançar para o framework VUE.JS, que permite a criação de clientes JavaScript a executar num navegador no modo SPA (Single Page Application). Este é o documento [3]. Refere-se tanto ao servidor de cálculo de impostos construído no documento [1] como ao código do cliente JavaScript autónomo construído no [2]. Os leitores de [3] terão, portanto, por vezes, de consultar os documentos [1] e [2];
+  <li>uma vez dominado o ECMASCRIPT, é possível abordar o framework VUE.JS, que permite criar clientes JavaScript executáveis num navegador no modo SPA (Single Page Application). Trata-se do documento [3]. Este faz referência tanto ao servidor de cálculo de impostos desenvolvido no documento [1] como ao código do cliente JavaScript autónomo desenvolvido no [2]. Quem estiver a ler o documento [3] terá, por vezes, de consultar os documentos [1] e [2];
   </li>
-  <li>Depois de dominar o VUE.JS, pode passar para o framework NUXT.JS, que permite construir clientes JavaScript que funcionam num navegador no modo SSR (Server Side Rendered). Refere-se ao servidor de cálculo de impostos construído no documento [1], ao código cliente JavaScript autónomo construído no [2] e à aplicação [vue.js] desenvolvida no documento [3]. Os leitores de [4] terão, portanto, de consultar ocasionalmente os documentos [1], [2] e [3];
+  <li>uma vez dominado o VUE.JS, é possível abordar o framework NUXT.JS, que permite criar clientes JavaScript executados num navegador no modo SSR (renderização do lado do servidor). Este framework faz referência tanto ao servidor de cálculo de impostos desenvolvido no documento [1], ao código do cliente JavaScript autónomo criado em [2], bem como à aplicação [vue.js] desenvolvida no documento [3]. O leitor do documento [4] terá, por vezes, de consultar os documentos [1], [2] e [3];
   </li>
 </ul>
 
-<p>A versão mais recente do servidor de cálculo de impostos desenvolvido no documento [1] pode ser melhorada de várias formas:</p>
+<p>A última versão do servidor de cálculo de impostos desenvolvida no documento [1] pode ser melhorada de várias formas:</p>
 <ul>
-  <li>A versão atual é centrada no servidor. A tendência atual (julho de 2019) é no sentido de uma arquitetura cliente-servidor:
+  <li>a versão descrita centra-se no servidor. A tendência atual (julho de 2019) é para a arquitetura cliente/servidor:
     <ul>
-      <li>o servidor funciona como um serviço JSON;
+      <li>o servidor funciona como serviço jSON;
       </li>
-      <li>Uma página estática ou dinâmica serve como ponto de entrada para a aplicação web. Esta página contém HTML/CSS, bem como JavaScript;
+      <li>uma página estática ou dinâmica constitui o ponto de entrada da aplicação web. Esta página contém HTML /CSS, mas também Javascript;
       </li>
-      <li>as outras páginas da aplicação web são geradas dinamicamente por JavaScript:
+      <li>as restantes páginas da aplicação web são obtidas dinamicamente através do JavaScript:
         <ul>
-          <li>a página HTML pode ser gerada através da montagem de fragmentos estáticos, fornecidos pelo mesmo servidor que serviu a página inicial, ou construída inteiramente por JavaScript;
+          <li>a página HTML pode ser obtida através da montagem de fragmentos estáticos, fornecidos pelo mesmo servidor que forneceu a página inicial, ou então construída inteiramente pelo JavaScript;
           </li>
-          <li>estas diferentes páginas apresentam dados solicitados ao serviço JSON;
+          <li>estas diferentes páginas apresentam dados que são solicitados ao serviço jSON;
           </li>
         </ul>
       </li>
@@ -754,46 +755,45 @@
   </li>
 </ul>
 
-<p>Assim, o trabalho é distribuído entre o cliente e o servidor. O servidor, com a sua carga reduzida, consegue atender mais utilizadores.</p>
+<p>Assim, o trabalho é distribuído entre o cliente e o servidor. O servidor, assim aliviado, pode servir mais utilizadores.</p>
 <p>A arquitetura correspondente a este modelo é a seguinte:</p>
-<p><img src="images/100000000000074A0000024541501B05.png" width="560" height="174" style="width:14.81cm;height:4.611cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000074A0000024541501B05.png" /></p>
+<p><img src="images/100000000000074A0000024541501B05.png" width="560" height="174" style="width:14.81cm;height:4.613cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000074A0000024541501B05.png" /></p>
 <p><strong>JS</strong>: JavaScript</p>
 <p>O código JavaScript é do lado do cliente:</p>
 <ul>
-  <li>de um serviço que fornece páginas ou fragmentos estáticos ou não estáticos;
+  <li>de um serviço de páginas ou fragmentos, estáticos ou não;
   </li>
-  <li>um serviço JSON;
+  <li>de um serviço jSON;
   </li>
 </ul>
 
-<p>O código JavaScript é, portanto, um cliente JSON e, como tal, pode ser organizado em camadas <strong>[UI, lógica de negócio, DAO]</strong> (UI: Interface do Utilizador), tal como os nossos clientes JSON escritos em PHP. Em última análise, o navegador carrega apenas uma única página — a página inicial. Todas as outras páginas são obtidas e renderizadas pelo JavaScript. Este tipo de aplicação é designado <strong>por SPA</strong> (Single Page Application) ou <strong>APU</strong> (Single Page Application).</p>
-<p>Este tipo de aplicação também faz parte do que se conhece como aplicações <strong>AJAX</strong>: JavaScript Assíncrono e XML</p>
+<p>O código JavaScript é, portanto, um cliente jSON e, como tal, pode ser organizado em camadas <strong>[UI, métier, dao]</strong> (UI: Interface do Utilizador), tal como aconteceu com os nossos clientes jSON escritos em PHP. No final, o navegador carrega apenas uma única página, a página inicial. Todas as outras são obtidas e construídas pelo JavaScript. Este tipo de aplicação é designado por <strong>SPA</strong>: Single Page Application ou ainda <strong>APU</strong>: Aplicação de Página Única.</p>
+<p>Este tipo de aplicação também faz parte das aplicações denominadas <strong>AJAX</strong>: Asynchronous JavaScript e <strong>XML</strong></p>
 <ul>
-  <li><b>Assíncrono</b>: porque as chamadas do cliente JavaScript ao servidor JSON são assíncronas;
+  <li><b>Assíncrono</b>: porque as chamadas do cliente JavaScript para o servidor jSON são assíncronas;
   </li>
-  <li><b>XML</b>: porque o XML era a tecnologia utilizada antes do advento do JSON. No entanto, a sigla AJAX foi mantida;
+  <li><b>XML</b>: porque XML era a tecnologia utilizada antes do advento do jSON. No entanto, manteve-se a sigla AJAX;
   </li>
 </ul>
 
-<p>Iremos explorar esta arquitetura nos próximos capítulos. No lado do cliente, utilizaremos o framework JavaScript <strong>[Vue.js] [https://vuejs.org/]</strong> para escrever o cliente JavaScript para o servidor PHP JSON que descrevemos no documento [1].</p>
-<p><strong>[Vue.js]</strong> é uma estrutura JavaScript. Para compreendê-la, é necessário ter proficiência nesta linguagem. Neste documento, apresentamos a norma ECMAScript 6, que é a mais recente (em 2019) normalização desta linguagem. A história e o papel do ECMAScript podem ser consultados na Wikipédia <strong>[https://fr.wikipedia.org/wiki/ECMAScript]</strong>.</p>
-<p>Este documento fornece uma lista de <strong>scripts de consola</strong> JavaScript em várias áreas (estruturas da linguagem, acesso a bases de dados, acesso à Internet, programação em camadas e programação através de interfaces). O documento conclui com duas aplicações:</p>
-<p><strong>Uma aplicação de consola</strong> que funcionará como cliente para o servidor de cálculo de impostos desenvolvido no documento [1]. Este cliente terá a mesma arquitetura que o cliente de consola PHP desenvolvido no documento [1]:</p>
-<p><img src="images/100000000000069B0000028D0E16BB25.png" width="507" height="196" style="width:13.42cm;height:5.182cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000069B0000028D0E16BB25.png" /></p>
+<p>Iremos analisar essa arquitetura nos próximos capítulos. Do lado do cliente, utilizaremos o framework JavaScript <strong>[Vue.js] [https://vuejs.org/]</strong> para escrever o cliente JavaScript do servidor jSON PHP que criámos no documento [1].</p>
+<p><strong>O [Vue.js]</strong> é um framework JavaScript. Para o compreender, é necessário dominar esta linguagem. Apresentamos neste documento a norma ECMAScript 6, que é a normalização mais recente (em 2019) desta linguagem. O histórico e o papel do ECMAScript podem ser consultados na Wikipédia <strong>[https://fr.wikipedia.org/wiki/ECMAScript]</strong>.</p>
+<p>Este documento apresenta uma lista de <strong>scripts de consola</strong> em JavaScript em diferentes áreas (estruturas da linguagem, acesso a bases de dados, à Internet, programação em camadas, programação por interfaces). O documento termina com duas aplicações:</p>
+<p><strong>Uma aplicação de consola</strong> que funcionará como cliente do servidor de cálculo de impostos desenvolvido no documento [1]. Este cliente terá a mesma arquitetura que a do cliente de consola PHP desenvolvido no documento [1]:</p>
+<p><img src="images/100000000000069B0000028D0E16BB25.png" width="507" height="196" style="width:13.42cm;height:5.181cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000069B0000028D0E16BB25.png" /></p>
 <ul>
-  <li>as camadas [7–9] serão as do cliente JavaScript em execução numa consola;
+  <li>as camadas [7-9] serão as do cliente JavaScript executado numa consola;
   </li>
-  <li>as camadas [1–4] são as do servidor PHP 7 desenvolvido no documento [1];
+  <li>as camadas [1-4] são as do servidor PHP 7 criado no documento [1];
   </li>
-  <li>ao contrário do cliente de consola PHP desenvolvido no documento [1], não haverá interações com o sistema de ficheiros local [6];
+  <li>ao contrário do cliente de consola PHP criado no documento [1], não haverá interações com o sistema de ficheiros local [6];
   </li>
 </ul>
 
-<p>Aqui temos uma aplicação cliente/servidor em que o cliente é uma aplicação de consola. Será escrita uma segunda aplicação em que o código das camadas [7–9] <strong>será portado para um navegador</strong>. Estaremos então prontos para abordar as estruturas JavaScript do navegador nos documentos [3] e [4].</p>
-<p>Os scripts neste documento estão comentados e a sua saída de consola é reproduzida. Por vezes, são fornecidas explicações adicionais. O documento requer uma leitura ativa: para compreender um script, deve ler o seu código, comentários e resultados de execução.</p>
-<p>Os exemplos deste documento estão disponíveis <strong>|aqui|</strong>.</p>
-<p>A aplicação de servidor PHP 7 pode ser testada <strong>|aqui|</strong>.</p>
-<p>Serge Tahé, outubro de 2019</p>
+<p>Temos aqui uma aplicação cliente/servidor em que o cliente é uma aplicação de consola. Será escrita uma segunda aplicação em que o código das camadas [7-9] <strong>será portado para um navegador</strong>. Estaremos então prontos para abordar os frameworks JavaScript dos navegadores nos documentos [3] e [4].</p>
+<p>Os scripts deste documento estão comentados e a sua execução na consola é reproduzida. Por vezes, são fornecidas explicações adicionais. O documento requer uma leitura ativa: para compreender um script, é necessário ler simultaneamente o seu código, os seus comentários e os resultados da sua execução.</p>
+<p>A aplicação de servidor PHP 7 pode ser testada <strong>|</strong><a href="https://stahe.github.io/pt-php7-juillet-2019/"><strong>aqui</strong></a><strong>|</strong>.</p>
+<p><strong>Serge Tahé</strong>, outubro de 2019</p>
 
 
 

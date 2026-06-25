@@ -1,0 +1,1412 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Introdução à linguagem ECMASCRIPT 6 através de exemplos">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/pt-ecmascript6-oct-2019/instalacao-de-um-ambiente-de-trabalho.html">
+      
+      
+        <link rel="prev" href="introducao-a-linguagem-ecmascript-6.html">
+      
+      
+        <link rel="next" href="os-fundamentos-do-javascript.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>2. Instalação de um ambiente de trabalho - Introdução à linguagem ECMASCRIPT 6 através de exemplos</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Introdução à linguagem ECMASCRIPT 6 através de exemplos";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2-instalacao-de-um-ambiente-de-trabalho" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Introdução à linguagem ECMASCRIPT 6 através de exemplos" class="md-header__button md-logo" aria-label="Introdução à linguagem ECMASCRIPT 6 através de exemplos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introdução à linguagem ECMASCRIPT 6 através de exemplos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. Instalação de um ambiente de trabalho
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Mudar para o modo escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mudar para o modo escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Mudar para o modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mudar para o modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/stahe/pt-ecmascript6-oct-2019" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Introdução à linguagem ECMASCRIPT 6 através de exemplos" class="md-nav__button md-logo" aria-label="Introdução à linguagem ECMASCRIPT 6 através de exemplos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introdução à linguagem ECMASCRIPT 6 através de exemplos
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/stahe/pt-ecmascript6-oct-2019" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bem-vindo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="introducao-a-linguagem-ecmascript-6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Introdução à linguagem ECMASCRIPT 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Instalação de um ambiente de trabalho
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="instalacao-de-um-ambiente-de-trabalho.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Instalação de um ambiente de trabalho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#21-ambiente-de-trabalho-para-o-servidor-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Ambiente de trabalho para o servidor web
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.1. Ambiente de trabalho para o servidor web">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#211-instalacao-do-laragon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.1. Instalação do Laragon
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#212-instalacao-do-ide-netbeans-100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.2. Instalação do IDE NetBeans 10.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-ambiente-de-trabalho-para-o-javascript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Ambiente de trabalho para o JavaScript
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.2. Ambiente de trabalho para o JavaScript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221-configuracao-do-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1. Configuração do Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222-adicionar-extensoes-ao-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2. Adicionar extensões ao Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#223-alguns-comandos-uteis-do-vscode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.3. Alguns comandos úteis do [VSCode]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="os-fundamentos-do-javascript.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Os fundamentos do JavaScript
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="as-tabelas.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. As tabelas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="os-objetos-literais.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Os objetos literais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="as-cadeias-de-caracteres.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. As cadeias de caracteres
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="expressoes-regulares.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Expressões regulares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="as-funcoes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. As funções
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="erros-e-excecoes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Erros e exceções
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="os-modulos-es6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Os módulos ES6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="programacao-orientada-a-eventos-e-funcoes-assincronas.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Programação orientada a eventos e funções assíncronas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="as-funcoes-http-em-javascript.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. As funções HTTP em JavaScript
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="as-classes.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. As classes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="clientes-http-javascript-do-servico-de-calculo-de-impostos.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Clientes HTTP JavaScript do serviço de cálculo de impostos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="2-instalacao-de-um-ambiente-de-trabalho">2. <span style="color: #365f91">Instalação de um ambiente de trabalho</span></h1>
+<p>Vamos utilizar as seguintes ferramentas (no Windows 10 de 64 bits):</p>
+<ul>
+  <li>[Laragon] para executar o servidor web PHP;
+  </li>
+  <li>[Netbeans] para modificar o código PHP;
+  </li>
+  <li>[Visual Studio Code] para escrever os códigos JavaScript;
+  </li>
+  <li><b>[node.js] </b>para os executar;
+  </li>
+  <li><b>[npm] </b>para descarregar e instalar as bibliotecas JavaScript de que vamos precisar;
+  </li>
+</ul>
+
+<p><span id="toc42690193" name="toc42690193" class="odt-bookmark-anchor"></span>
+<span id="toc42690579" name="toc42690579" class="odt-bookmark-anchor"></span></p>
+<h2 id="21-ambiente-de-trabalho-para-o-servidor-web">2.1. <span style="color: #4f81bd">Ambiente de trabalho para o servidor web</span></h2>
+<p>Os scripts PHP foram escritos e testados no seguinte ambiente:</p>
+<ul>
+  <li>um ambiente de servidor web Apache / SGBD MySQL / PHP 7.3 denominado <b>Laragon;</b>
+  </li>
+  <li>o ambiente de desenvolvimento <b>NetBeans 10.0 (</b>IDE<b>);</b>
+  </li>
+</ul>
+
+<p><span id="refheadingtoc45843531951845" name="refheadingtoc45843531951845" class="odt-bookmark-anchor"></span>
+<span id="toc42690194" name="toc42690194" class="odt-bookmark-anchor"></span>
+<span id="toc42690580" name="toc42690580" class="odt-bookmark-anchor"></span>
+<span id="laragon" name="laragon" class="odt-bookmark-anchor"></span>
+<span id="installationdelaragon" name="installationdelaragon" class="odt-bookmark-anchor"></span></p>
+<h3 id="211-instalacao-do-laragon">2.1.1. <span style="color: #4f81bd">Instalação do Laragon</span></h3>
+<p>O Laragon é um pacote que reúne vários programas:</p>
+<ul>
+  <li>um servidor web Apache. Iremos utilizá-lo para escrever scripts web em PHP;
+  </li>
+  <li>o SGBD MySQL;
+  </li>
+  <li>a linguagem de script PHP;
+  </li>
+  <li>um servidor Redis que implementa um cache para aplicações web:
+  </li>
+</ul>
+
+<p>O Laragon pode ser descarregado (março de 2019) no seguinte endereço:</p>
+<p><a href="https://laragon.org/download/"><u><span style="color: #0563c1">https://laragon.org/download/</span></u></a></p>
+<p><img src="images/10000000000005AC000003184BDF25EA.png" width="363" height="198" style="width:9.603cm;height:5.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005AC000003184BDF25EA.png" /></p>
+<p><img src="images/100000000000086200000337E13872C5.png" width="536" height="206" style="width:14.19cm;height:5.442cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000086200000337E13872C5.png" /></p>
+<p><img src="images/100000000000088C0000033343F79C47.png" width="547" height="205" style="width:14.469cm;height:5.42cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000088C0000033343F79C47.png" /></p>
+<ul>
+  <li>A instalação <b>[1-5] </b>gera a seguinte estrutura de árvore:
+  </li>
+</ul>
+
+<p><img src="images/100000000000083D000003996FDD348B.png" width="633" height="276" style="width:16.739cm;height:7.31cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000083D000003996FDD348B.png" /></p>
+<ul>
+  <li>em <b>[6], </b>a pasta de instalação de PHP;
+  </li>
+</ul>
+
+<p>Ao iniciar o <strong>[Laragon],</strong> é apresentada a seguinte janela:</p>
+<p><img src="images/10000000000004F800000346ED7C4AFF.png" width="382" height="251" style="width:10.102cm;height:6.652cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004F800000346ED7C4AFF.png" /></p>
+<ul>
+  <li><b>[1]</b>: o menu principal do Laragon;
+  </li>
+  <li><b>[2]</b>: o botão <b>[Start All] </b>inicia o servidor web Apache e o SGBD MySQL;
+  </li>
+  <li><b>[3]</b>: o botão <b>[WEB] </b>apresenta a página web <b>[http://localhost], </b>que corresponde ao ficheiro PHP <b>[&lt;laragon&gt;/www/index.php], </b>em que &lt;laragon&gt; é a pasta de instalação do Laragon;
+  </li>
+  <li><b>[4]</b>: o botão <b>[Database] </b>permite gerir o SGBD e o MySQL com a ferramenta <b>[phpMyAdmin]</b>. É necessário instalar esta ferramenta previamente;
+  </li>
+  <li><b>[5]</b>: o botão <b>[Terminal] </b>abre um terminal de comandos;
+  </li>
+  <li><b>[6]</b>: o botão <b>[Root] </b>abre o Explorador do Windows com a pasta <b>[&lt;laragon&gt;/www]</b> selecionada, que é a raiz do site <b>[http://localhost]</b>. É aqui que devem ser colocadas todas as aplicações web geridas pelo servidor Apache do Laragon;
+  </li>
+</ul>
+
+<p>Vamos abrir um terminal Laragon <strong>[5]</strong>:</p>
+<p><img src="images/1000000000000745000002AC1D4C0E92.png" width="558" height="205" style="width:14.773cm;height:5.429cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000745000002AC1D4C0E92.png" /></p>
+<ul>
+  <li>em <b>[1]</b>, o tipo de terminal. Estão disponíveis três tipos de terminais em <b>[6]</b>;
+  </li>
+  <li>em <b>[2, 3]</b>: a pasta atual;
+  </li>
+  <li>em <b>[4]</b>, introduz-se o comando <b>[echo %PATH%], </b>que apresenta a lista de pastas exploradas durante a procura de um executável. Todas as pastas principais do Laragon estão incluídas neste caminho dos executáveis, o que não aconteceria se abríssemos uma janela de comandos <b>[cmd] </b>no Windows. Neste documento, quando for necessário introduzir comandos para instalar um determinado software, esses comandos são geralmente introduzidos num terminal do Laragon;
+  </li>
+</ul>
+
+<p><span id="refheadingtoc45845531951845" name="refheadingtoc45845531951845" class="odt-bookmark-anchor"></span>
+<span id="toc42690195" name="toc42690195" class="odt-bookmark-anchor"></span>
+<span id="toc42690581" name="toc42690581" class="odt-bookmark-anchor"></span>
+<span id="installationdelide" name="installationdelide" class="odt-bookmark-anchor"></span></p>
+<h3 id="212-instalacao-do-ide-netbeans-100">2.1.2. <span style="color: #4f81bd">Instalação do IDE NetBeans 10.0</span></h3>
+<p>O IDE NetBeans 10.0 pode ser descarregado na seguinte morada (março de 2019):</p>
+<p><a href="https://netbeans.apache.org/download/index.html"><u><span style="color: #0563c1">https://netbeans.apache.org/download/index.HTML</span></u></a></p>
+<p><img src="images/10000000000007BD0000037EBD90F9D8.png" width="495" height="223" style="width:13.1cm;height:5.913cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007BD0000037EBD90F9D8.png" /></p>
+<p>O ficheiro descarregado é um ficheiro zip que basta descompactar. Depois de instalar e iniciar o NetBeans, é possível criar um primeiro projeto PHP.</p>
+<p><img src="images/10000000000005C4000001A8D40DAF59.png" width="443" height="127" style="width:11.719cm;height:3.373cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005C4000001A8D40DAF59.png" /></p>
+<ul>
+  <li>em <b>[1]</b>, selecione a opção «File / New Project»;
+  </li>
+  <li>no <b>[2]</b>, selecione a categoria <b>[PHP]</b>;
+  </li>
+  <li>no <b>[3]</b>, selecione o tipo de projeto <b>[PHP Application]</b>;
+  </li>
+</ul>
+
+<p><img src="images/100000000000085A000001CEB2D6C5E9.png" width="641" height="139" style="width:16.97cm;height:3.671cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000085A000001CEB2D6C5E9.png" /></p>
+<ul>
+  <li>em <b>[4]</b>, atribuir um nome ao projeto;
+  </li>
+  <li>em <b>[5]</b>, escolha uma pasta para o projeto;
+  </li>
+  <li>em <b>[6]</b>, selecione a versão do PHP que descarregou;
+  </li>
+  <li>em <b>[7]</b>, selecione a codificação UTF-8 para os ficheiros PHP;
+  </li>
+  <li>No <b>[8]</b>, selecione o modo <b>[Script] </b>para executar os scripts PHP no modo de linha de comandos. Selecione <b>[Local WEB Server] </b>para executar um script PHP num ambiente web;
+  </li>
+  <li>em <b>[9,10]</b>, indicar o diretório de instalação do interpretador PHP do pacote Laragon:
+  </li>
+</ul>
+
+<p><img src="images/10000000000005DC0000025C1FB2220C.png" width="450" height="181" style="width:11.912cm;height:4.791cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005DC0000025C1FB2220C.png" /></p>
+<ul>
+  <li>selecione <b>[Finish] </b>para concluir o assistente de criação do projeto PHP;
+  </li>
+</ul>
+
+<p><img src="images/100000000000070C0000020CD9C9D0E3.png" width="541" height="157" style="width:14.319cm;height:4.159cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000070C0000020CD9C9D0E3.png" /></p>
+<ul>
+  <li>em <b>[11]</b>, o projeto é criado com um script <b>[index.php]</b>;
+  </li>
+  <li>em <b>[12]</b>, escreve-se um script PHP mínimo;
+  </li>
+  <li>em <b>[13]</b>, executa-se <b>o [index.php]</b>;
+  </li>
+</ul>
+
+<p><img src="images/100000000000074C00000147E3253FF8.png" width="561" height="98" style="width:14.833cm;height:2.589cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000074C00000147E3253FF8.png" /></p>
+<ul>
+  <li>no <b>[14]</b>, os resultados aparecem na janela <b>[output] </b>do NetBeans;
+  </li>
+  <li>no <b>[15]</b>, cria-se um novo script;
+  </li>
+  <li>em <b>[16]</b>, o novo script;
+  </li>
+</ul>
+
+<p>O leitor poderá criar todos os scripts que se seguem em diferentes pastas do mesmo projeto PHP. Os códigos-fonte dos scripts deste documento estão disponíveis na seguinte estrutura de pastas do NetBeans:</p>
+<p><img src="images/1000000000000644000002E5AEA38430.png" width="561" height="259" style="width:14.85cm;height:6.862cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000644000002E5AEA38430.png" /></p>
+<p>Os scripts deste documento estão localizados na estrutura do projeto <strong>[scripts-console] [1]</strong>. Iremos utilizar também as bibliotecas PHP, que serão colocadas na pasta <strong>[&lt;laragon-lite&gt;/www/vendor] [2],</strong> em que &lt;laragon-lite&gt; é a pasta de instalação do software Laragon. Para que o NetBeans reconheça as bibliotecas de <strong>[2]</strong> como parte do projeto <strong>[scripts-console]</strong>, temos de incluir a pasta <strong>[vendor] [2]</strong> no ramo <strong>[Include Path] [3]</strong> do projeto. Vamos configurar o NetBeans para que a pasta <strong>[&lt;laragon-lite&gt;/www/vendor] [2]</strong> seja incluída em qualquer novo projeto PHP e não apenas no projeto <strong>[scripts-console]</strong>:</p>
+<p><img src="images/10000000000007C4000002C3270A2133.png" width="696" height="248" style="width:18.41cm;height:6.549cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007C4000002C3270A2133.png" /></p>
+<ul>
+  <li>no <b>[1-2]</b>, acedemos às opções do NetBeans;
+  </li>
+  <li>no <b>[3-4]</b>, configuramos as opções do PHP;
+  </li>
+  <li>em <b>[5-7]</b>, configura-se o <b>[Global Include Path] </b>a partir do PHP: as pastas indicadas em <b>[7] </b>são automaticamente incluídas no <b>[Include Path] </b>de qualquer projeto PHP;
+  </li>
+</ul>
+
+<p><img src="images/100000000000025000000231F599A184.png" width="207" height="196" style="width:5.48cm;height:5.189cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000025000000231F599A184.png" /></p>
+<ul>
+  <li>no <b>[9]</b>, acede-se às propriedades do ramo <b>[Include Path]</b>;
+  </li>
+  <li>no <b>[10-11]</b>, as novas bibliotecas exploradas pelo NetBeans. O NetBeans explora o código PHP dessas bibliotecas e memoriza as suas classes, interfaces, funções… para poder oferecer ajuda ao programador;
+  </li>
+</ul>
+
+<p><img src="images/1000000000000403000004FDD8A5CFCC.png" width="360" height="447" style="width:9.513cm;height:11.83cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000403000004FDD8A5CFCC.png" /></p>
+<ul>
+  <li>em <b>[12]</b>, um código utiliza a classe <b>[PhpMimeMailParser\Parser] </b>da biblioteca <b>[vendor/php-mime-mail-parser]</b>;
+  </li>
+  <li>em <b>[13]</b>, o NetBeans sugere os métodos desta classe;
+  </li>
+  <li>em <b>[14-15]</b>, o NetBeans apresenta a documentação do método selecionado;
+  </li>
+</ul>
+
+<p>O conceito de <strong>[Include Path]</strong> é, neste caso, específico do NetBeans. PHP também possui este conceito, mas, à primeira vista, trata-se de dois conceitos diferentes.</p>
+<p>Agora que o ambiente de trabalho já está instalado, podemos abordar os conceitos básicos do PHP.</p>
+<h2 id="22-ambiente-de-trabalho-para-o-javascript">2.2. <span style="color: #4f81bd">Ambiente de trabalho para o JavaScript</span></h2>
+<p>Estas ferramentas podem ser instaladas a partir do Laragon (ver parágrafo com <a href="../../../../../../st-2020/cours/ecmascript6/masters/02/chap-02.docx#laragon"><u><span style="color: #0563c1">o link</span></u></a>):</p>
+<p><img src="images/100000000000056B0000046C43F6DAF0.png" width="485" height="396" style="width:12.839cm;height:10.479cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000056B0000046C43F6DAF0.png" /></p>
+<p>No <strong>[4]</strong>, instala-se o <strong>[node.js]</strong>. Assim que a instalação estiver concluída, abre-se um terminal Laragon (ver parágrafo <a href="../../../../../../st-2020/cours/ecmascript6/masters/02/chap-02.docx#laragon"><u><span style="color: #0563c1">com o link</span></u></a>) e verifica-se a versão instalada do <strong>[node.js]</strong> (1), bem como a do <strong>[npm]</strong> (2):</p>
+<p><img src="images/100000000000082E000003C2B0ACC9CF.png" width="628" height="289" style="width:16.619cm;height:7.639cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000082E000003C2B0ACC9CF.png" /></p>
+<p>Em seguida, instalamos o Visual Studio Code, frequentemente designado por <strong>[code], [VSCode]</strong> ou <strong>[3-6]</strong>. Feito isto, podemos iniciar esta ferramenta de desenvolvimento:</p>
+<p><img src="images/1000000000000416000001E820D7CD65.png" width="366" height="171" style="width:9.693cm;height:4.523cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000416000001E820D7CD65.png" /></p>
+<p><img src="images/10000000000003DC0000025F402EB813.png" width="346" height="212" style="width:9.149cm;height:5.622cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003DC0000025F402EB813.png" /></p>
+<h3 id="221-configuracao-do-visual-studio-code">2.2.1. <span style="color: #4f81bd">Configuração do Visual Studio Code</span></h3>
+<p>Vamos agora mostrar como configurámos <strong>o [VSCode]</strong> para que o leitor compreenda as capturas de ecrã que irão aparecer de vez em quando. O leitor é livre de configurar <strong>o [VSCode]</strong> como entender. Pode até instalar o seu ambiente de trabalho preferido. Isso não tem grande importância para o que vamos fazer a seguir.</p>
+<p>Em primeiro lugar, alteramos o aspeto da janela do <strong>[VSCode]</strong> para ter um fundo claro em vez de preto:</p>
+<p><img src="images/100000000000044F000003D84B9CD393.png" width="386" height="344" style="width:10.209cm;height:9.11cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000044F000003D84B9CD393.png" /></p>
+<p>Em seguida, ocultamos a barra à esquerda <strong>[1-2],</strong> cujos elementos também estão disponíveis no menu. Em <strong>[3-6]</strong>, definimos que o código seja formatado sempre que o ficheiro for guardado e sempre que for feito um copiar/colar.</p>
+<p><img src="images/10000000000005A100000274C91A5311.png" width="504" height="220" style="width:13.34cm;height:5.823cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005A100000274C91A5311.png" /></p>
+<p>Depois de guardar a configuração <strong>[Ctrl-S]</strong>, é possível fechar a janela <strong>[Settings] [7]</strong>. É possível regressar a qualquer momento à configuração de <strong>[VSCode] [8-10]</strong>:</p>
+<p><img src="images/100000000000057900000252073FE54B.png" width="490" height="208" style="width:12.972cm;height:5.502cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000057900000252073FE54B.png" /></p>
+<p>Estas configurações são guardadas num ficheiro <strong>[settings.json]</strong> que pode ser editado diretamente. Abramos a janela de configuração <strong>[Settings],</strong> tal como foi visto:</p>
+<p><img src="images/10000000000003A400000309C9207C53.png" width="280" height="234" style="width:7.421cm;height:6.189cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003A400000309C9207C53.png" /></p>
+<p>No <strong>[4]</strong>, é possível editar diretamente o ficheiro <strong>[settings.json]</strong>:</p>
+<p><img src="images/1000000000000477000001CB92EE6B4A.png" width="400" height="161" style="width:10.59cm;height:4.249cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000477000001CB92EE6B4A.png" /></p>
+<ul>
+  <li>em <b>[1]</b>, o caminho do ficheiro <b>[settings.json]</b>. Uma forma de voltar à configuração predefinida é eliminar este ficheiro;
+  </li>
+  <li>no ficheiro <b>[2]</b>, as configurações que acabámos de fazer;
+  </li>
+</ul>
+
+<p>Agora, vamos abrir um terminal dentro do <strong>[VSCode] [1-2]</strong>:</p>
+<p><img src="images/100000000000062D000000FD7AF2926B.png" width="553" height="88" style="width:14.64cm;height:2.341cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000062D000000FD7AF2926B.png" /></p>
+<ul>
+  <li>em <b>[3]</b>, o tipo de terminal aberto, neste caso PowerShell;
+  </li>
+  <li>em <b>[4]</b>, é possível introduzir comandos do Windows;
+  </li>
+  <li>em <b>[6]</b>, é possível abrir outros terminais;
+  </li>
+  <li>em <b>[5]</b>, a lista de terminais abertos;
+  </li>
+  <li>em <b>[7]</b>, encerra o terminal ativo;
+  </li>
+</ul>
+
+<p>Iremos utilizar o terminal de <strong>[VSCode]</strong> para instalar pacotes (bibliotecas) de JavaScript com a ferramenta <strong>[npm]</strong> (Node Package Manager). Vamos verificar, tal como fizemos anteriormente num terminal Laragon, a versão instalada do <strong>[npm]</strong>:</p>
+<p><img src="images/10000000000007ED00000209842B66FC.png" width="609" height="156" style="width:16.11cm;height:4.129cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007ED00000209842B66FC.png" /></p>
+<p>Vemos que o comando <strong>[npm]</strong> não foi reconhecido. Isto significa que não pertence ao PATH (lista de pastas a explorar para procurar um executável, neste caso <strong>o [npm]</strong>) do terminal. É possível saber qual é o PATH utilizado pelo terminal:</p>
+<p><img src="images/10000000000007FF0000014E9059DCF6.png" width="614" height="100" style="width:16.251cm;height:2.649cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007FF0000014E9059DCF6.png" /></p>
+<p>O ficheiro executável <strong>[npm]</strong> não se encontra nestas pastas. Tal como as outras ferramentas instaladas pelo Laragon, encontra-se na pasta <strong>[&lt;laragon&gt;\bin]</strong> do Laragon e, mais especificamente, na subpasta de <strong>[nodejs] [4-6]</strong>.</p>
+<p><img src="images/10000000000005940000032320B65C37.png" width="500" height="281" style="width:13.22cm;height:7.442cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005940000032320B65C37.png" /></p>
+<p>Para iniciar <strong>o [VSCode]</strong> e aceder ao <strong>[npm]</strong>, iremos iniciar <strong>o [VSCode]</strong> a partir de um terminal do Laragon. Quando executado desta forma, <strong>o [VSCode]</strong> herdará o PATH do terminal Laragon, que, por sua vez, contém a pasta com os executáveis <strong>[node]</strong> e <strong>[npm]</strong>:</p>
+<p><img src="images/1000000000000751000002CCD6AEAFB8.png" width="562" height="215" style="width:14.863cm;height:5.68cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000751000002CCD6AEAFB8.png" /></p>
+<ul>
+  <li>em <b>[1]</b>: introduz-se o comando <b>[path]</b>;
+  </li>
+  <li>em <b>[2]</b>: a lista de pastas do PATH. Nela vemos a pasta <b>[node-v10] [2]</b>, o que nos garante que os executáveis <b>[node] </b>e <b>[npm] </b>serão encontrados;
+  </li>
+</ul>
+
+<p><strong>O [VSCode]</strong> é iniciado a partir de um terminal Laragon com o comando <strong>[code]</strong>:</p>
+<p><img src="images/10000000000006240000015D9AFE81A9.png" width="550" height="122" style="width:14.559cm;height:3.23cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006240000015D9AFE81A9.png" /></p>
+<ul>
+  <li>no <b>[2]</b>, abre-se um terminal PowerShell no <b>[VSCode]</b>;
+  </li>
+  <li>em <b>[3-4]</b>, verifica-se que os executáveis <b>[node] </b>e <b>[npm] </b>estão acessíveis;
+  </li>
+</ul>
+
+<p><strong>Nota</strong>: não se deve fechar o terminal Laragon que iniciou o ambiente de desenvolvimento <strong>[VSCode]</strong>, caso contrário, o próprio VSCode fecha-se.</p>
+<p>Vamos efetuar uma última configuração: vamos alterar o terminal predefinido do <strong>[VSCode]</strong>:</p>
+<p><img src="images/10000000000007D40000014B0FA726FE.png" width="601" height="99" style="width:15.91cm;height:2.632cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007D40000014B0FA726FE.png" /></p>
+<p><img src="images/1000000000000423000001451BF4678C.png" width="371" height="114" style="width:9.813cm;height:3.009cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000423000001451BF4678C.png" /></p>
+<p>O ficheiro <strong>[settings.json]</strong> é atualizado imediatamente:</p>
+<p><img src="images/1000000000000628000001AD7E4B77E8.png" width="552" height="150" style="width:14.593cm;height:3.971cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000628000001AD7E4B77E8.png" /></p>
+<p>Agora, vamos abrir um novo terminal <strong>[VSCode] [1]</strong>:</p>
+<p><img src="images/100000000000090E000002A0C905833B.png" width="579" height="168" style="width:15.332cm;height:4.44cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000090E000002A0C905833B.png" /></p>
+<ul>
+  <li>em <b>[2]</b>, um terminal <b>[cmd] </b>(não PowerShell);
+  </li>
+  <li>em <b>[3]</b>, o comando <b>[path] </b>apresenta o PATH do terminal;
+  </li>
+  <li>em <b>[4]</b>, é possível ver claramente a pasta dos executáveis <b>[node] </b>e <b>[npm]</b>
+  </li>
+</ul>
+
+<h3 id="222-adicionar-extensoes-ao-visual-studio-code">2.2.2. <span style="color: #4f81bd">Adicionar extensões ao Visual Studio Code</span></h3>
+<p>Vamos criar um ficheiro JavaScript com <strong>o [VSCode]</strong>:</p>
+<p><img src="images/10000000000005190000010B180B6943.png" width="522" height="107" style="width:13.809cm;height:2.82cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005190000010B180B6943.png" /></p>
+<p><img src="images/10000000000005DA0000025BB4FD2951.png" width="599" height="241" style="width:15.85cm;height:6.382cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005DA0000025BB4FD2951.png" /></p>
+<ul>
+  <li>no <b>[3-4]</b>, criamos uma pasta;
+  </li>
+  <li>em <b>[5]</b>, definimos essa pasta como a pasta atual de <b>[VSCode]</b>;
+  </li>
+  <li>em <b>[6]</b>, abre-se um terminal;
+  </li>
+  <li>em <b>[7]</b>, verifica-se que estamos na pasta selecionada. As operações a seguir serão realizadas nesta pasta;
+  </li>
+</ul>
+
+<p><img src="images/100000000000058F000000EE15D6877B.png" width="640" height="107" style="width:16.94cm;height:2.829cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000058F000000EE15D6877B.png" /></p>
+<ul>
+  <li>em <b>[1-3]</b>: cria-se uma nova pasta;
+  </li>
+  <li>em <b>[4]</b>: adiciona-se um ficheiro a esta pasta;
+  </li>
+</ul>
+
+<p><img src="images/100000000000051200000101A629280C.png" width="584" height="116" style="width:15.452cm;height:3.06cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000051200000101A629280C.png" /></p>
+<ul>
+  <li>em <b>[5-7]</b>: criamos o nosso primeiro programa em JavaScript;
+  </li>
+</ul>
+
+<p><img src="images/10000000000005F4000000FA91BA1D06.png" width="686" height="113" style="width:18.15cm;height:2.979cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005F4000000FA91BA1D06.png" /></p>
+<ul>
+  <li>em <b>[8-9]</b>: executa-se o programa JavaScript;
+  </li>
+  <li>o resultado aparece na consola de execução <b>[10]</b>. Vemos em <b>[11] </b>o comando que foi executado: foi a aplicação <b>[node] </b>que executou o script <b>[test-01.js]</b>. Isto só foi possível porque este executável se encontra no PATH do <b>[VSCode]</b>; caso contrário, teríamos obtido um erro a indicar que o comando <b>[node] </b>era desconhecido;
+  </li>
+</ul>
+
+<p>Vamos proceder da mesma forma para executar um segundo script, o <strong>[test-02.js]</strong>:</p>
+<p><img src="images/10000000000006BB000003E9B21EBE8A.png" width="517" height="300" style="width:13.681cm;height:7.939cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006BB000003E9B21EBE8A.png" /></p>
+<ul>
+  <li>em <b>[1-3]</b>, define-se o novo script. A instrução <b>[use strict] </b>da linha 1 exige uma verificação rigorosa da sintaxe. Neste contexto, qualquer variável deve ser declarada com uma das palavras-chave <b>[let, const, var]</b>. Não é o caso da variável <b>[x] </b>da linha 2;
+  </li>
+  <li>quando se executa este código através de <b>[Ctrl-F5]</b>, obtém-se o erro <b>[5]</b>. É possível ser avisado deste tipo de erro antes da execução. É preferível fazê-lo. Vamos fazer duas coisas:
+    <ul>
+      <li>instalar, com <b>o [npm], </b>uma biblioteca chamada <b>[eslint] </b>que verifica se a sintaxe do script está em conformidade com a norma ECMAScript 6;
+      </li>
+      <li>instalar uma extensão para o Visual Studio Code, também chamada ESLINT, que facilita a utilização da biblioteca <b>[eslint] </b>no <b>[VSCode]</b>;
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>Vamos, em primeiro lugar, instalar a biblioteca JavaScript <strong>[eslint]</strong> utilizando a ferramenta <strong>[npm]</strong>. Para instalar uma biblioteca (também designada por «pacote») <strong>[npm]</strong>, é necessário saber o seu nome exato. Caso contrário, pode-se aceder ao site da <strong>[npm]</strong> na URL (2019) <strong>[https://www.npmjs.com/]</strong>:</p>
+<p><img src="images/10000000000005EE00000222D0B899C3.png" width="607" height="218" style="width:16.06cm;height:5.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005EE00000222D0B899C3.png" /></p>
+<ul>
+  <li>em <b>[3]</b>, os pacotes que começam por <b>[esl]</b>;
+  </li>
+  <li>em <b>[4-6]</b>, encontra-se o pacote <b>[eslint]</b>;
+  </li>
+</ul>
+
+<p><img src="images/10000000000005DF000004B536C182C3.png" width="451" height="361" style="width:11.929cm;height:9.56cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005DF000004B536C182C3.png" /></p>
+<ul>
+  <li>em <b>[7]</b>, o comando <b>[npm] </b>para instalar o pacote <b>[eslint]</b>;
+  </li>
+  <li>em <b>[8]</b>, a configuração do pacote;
+  </li>
+  <li>em <b>[9]</b>, a sua utilização para verificar a sintaxe de um script JavaScript;
+  </li>
+</ul>
+
+<p>Instalamos o pacote <strong>[eslint]</strong> numa janela <strong>[Terminal]</strong> do <strong>[VSCode]</strong>. Em primeiro lugar, temos de criar um ficheiro <strong>[package.json]</strong> na raiz da pasta de trabalho do <strong>[VSCode]</strong>. Este ficheiro conterá a lista dos pacotes jS utilizados pelo projeto <strong>[VSCode]</strong>:</p>
+<p><img src="images/100000000000064100000169A1FABEA2.png" width="640" height="144" style="width:16.94cm;height:3.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000064100000169A1FABEA2.png" /></p>
+<ul>
+  <li>em <b>[1]</b>, clique com o botão direito do rato no explorador de projetos (não na pasta «tests»);
+  </li>
+  <li>no <b>[3-4]</b>, cria-se o ficheiro <b>[package.json] </b>na raiz do projeto <b>[javascript]</b>, ao mesmo nível que a pasta <b>[tests] </b>(mas não dentro de <b>[tests]</b>);
+  </li>
+  <li>em <b>[4-6]</b>, insere-se no ficheiro <b>[package.json] </b>um objeto jSON vazio;
+  </li>
+</ul>
+
+<p>Em seguida, abre-se um terminal <strong>[VSCode]</strong> para instalar <strong>o [eslint]</strong>:</p>
+<p><img src="images/100000000000062900000110F59B17DB.png" width="631" height="109" style="width:16.692cm;height:2.88cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000062900000110F59B17DB.png" /></p>
+<ul>
+  <li>no <b>[2]</b>, estamos na raiz do projeto <b>[javascript]</b>;
+  </li>
+  <li>em <b>[3]</b>, o comando que instala o pacote <b>[eslint]</b>;
+  </li>
+  <li>após a execução,
+    <ul>
+      <li>em <b>[4-5]</b>, o ficheiro <b>[package.json] </b>foi alterado. Na linha 3, encontra-se a versão instalada do <b>[eslint]</b>. Na linha 2, <b>[devDependencies] </b>corresponde ao argumento <b>[--save-dev] </b>da instalação. Este argumento significa que a dependência instalada deve ser registada no ficheiro <b>[package.json] </b>como elemento da propriedade <b>[devDependencies]</b>. Esta propriedade enumera as dependências do projeto que são necessárias no modo de desenvolvimento, mas não no modo de produção. De facto, a dependência <b>[eslint]</b> é necessária apenas em desenvolvimento para verificar se o código escrito cumpre a norma ECMAScript;
+      </li>
+      <li>em <b>[6]</b>, surgiu uma pasta <b>[node_modules] </b>no projeto. É nesta pasta que estão instaladas as dependências do projeto;
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A700000393F9E4EDBB.png" width="148" height="320" style="width:3.919cm;height:8.47cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A700000393F9E4EDBB.png" /></p>
+<ul>
+  <li>em <b>[7]</b>, parte dos pacotes instalados. Estes são muito numerosos. Com efeito, não só foi instalado o pacote <b>[eslint]</b>, como também todos os pacotes dos quais este depende;
+  </li>
+</ul>
+
+<p><img src="images/100000000000061600000238E3D7FE6D.png" width="623" height="227" style="width:16.491cm;height:6.01cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000061600000238E3D7FE6D.png" /></p>
+<ul>
+  <li><b>[1-2]</b>, num terminal <b>[VSCode]</b>, executa-se o comando de configuração do pacote <b>[eslint]</b>. Este irá apresentar várias perguntas <b>[3] </b>para saber como se pretende utilizar <b>o [eslint]</b>. Em caso de dúvida, mantenha as opções predefinidas. Para selecionar uma opção, utilize as setas para cima e para baixo do teclado para escolher a opção e, em seguida, confirme-a;
+  </li>
+  <li>em <b>[4]</b>, foi criado um ficheiro <b>[.eslintrc.js] </b>na raiz do projeto;
+  </li>
+  <li>em <b>[6]</b>, o conteúdo do ficheiro. Pode copiar esse conteúdo para o seu próprio ficheiro;
+  </li>
+</ul>
+
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">module.exports = {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;env&quot;</span><span style="color:#000000">: {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#a31515">&quot;browser&quot;</span><span style="color:#000000">: </span><span style="color:#0000ff">true</span><span style="color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#a31515">&quot;es6&quot;</span><span style="color:#000000">: </span><span style="color:#0000ff">true</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;extends&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;eslint:recommended&quot;</span><span style="color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;globals&quot;</span><span style="color:#000000">: {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#a31515">&quot;Atomics&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;readonly&quot;</span><span style="color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#a31515">&quot;SharedArrayBuffer&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;readonly&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;parserOptions&quot;</span><span style="color:#000000">: {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#a31515">&quot;ecmaVersion&quot;</span><span style="color:#000000">: 2018,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#a31515">&quot;sourceType&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;module&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;rules&quot;</span><span style="color:#000000">: {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
+</code></pre></div>
+
+<p>Tudo isto não é suficiente para identificar os erros do ficheiro <strong>[test-02.js]</strong>:</p>
+<p><img src="images/10000000000005D20000013B8E6ACD0B.png" width="596" height="126" style="width:15.769cm;height:3.33cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005D20000013B8E6ACD0B.png" /></p>
+<ul>
+  <li>é necessário introduzir o comando <b>[2-3] </b>para que o ficheiro <b>[tests/test-02.js] </b>seja analisado;
+  </li>
+  <li>no ficheiro <b>[4]</b>, é detetado o erro relativo à variável não declarada;
+  </li>
+</ul>
+
+<p>Vamos adicionar ao <strong>[VSCode]</strong> uma extensão que permitirá visualizar os erros de JavaScript em tempo real. Esta extensão baseia-se no pacote <strong>[eslint]</strong> que instalámos:</p>
+<p><img src="images/10000000000004EF000001CF056C9AF9.png" width="505" height="185" style="width:13.37cm;height:4.902cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004EF000001CF056C9AF9.png" /></p>
+<ul>
+  <li>no <b>[3-5]</b>, instalamos a extensão denominada <b>[ESLint]</b>;
+  </li>
+</ul>
+
+<p><img src="images/10000000000003F4000002F6870BF687.png" width="405" height="303" style="width:10.71cm;height:8.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003F4000002F6870BF687.png" /></p>
+<ul>
+  <li>em <b>[1]</b>, uma página com informações sobre a extensão recém-instalada;
+  </li>
+  <li>em <b>[2]</b>, vemos que o modo de verificação de <b>[ESLint] </b>é <b>[type]</b>, o que significa que a sintaxe dos scripts jS será verificada à medida que o texto for sendo digitado;
+  </li>
+</ul>
+
+<p>O ESLint pode ser configurado através do ficheiro de configuração geral do <strong>[VSCode]</strong>:</p>
+<p><img src="images/10000000000005E00000029178AD06F1.png" width="602" height="263" style="width:15.923cm;height:6.95cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005E00000029178AD06F1.png" /></p>
+<ul>
+  <li>no <b>[6-7]</b>, a configuração do <b>[ESLint]</b>. É aqui que poderá alterá-la;
+  </li>
+</ul>
+
+<p>Voltemos agora ao ficheiro <strong>[test-02.js]</strong>:</p>
+<p><img src="images/100000000000051B0000016E5E5A6757.png" width="523" height="146" style="width:13.831cm;height:3.872cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000051B0000016E5E5A6757.png" /></p>
+<ul>
+  <li>em <b>[3-4]</b>, os erros na variável <b>[x] </b>são agora assinalados;
+  </li>
+  <li>em <b>[5]</b>: o número de erros ESLint no ficheiro;
+  </li>
+  <li>em <b>[6]</b>, indica que na pasta <b>[tests] </b>existem ficheiros com erros;
+  </li>
+</ul>
+
+<p>Se corrigirmos o erro, os avisos de ESLint desaparecem:</p>
+<p><img src="images/10000000000003C60000022CE53950D1.png" width="386" height="222" style="width:10.222cm;height:5.883cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003C60000022CE53950D1.png" /></p>
+<p>Vamos agora instalar uma extensão chamada <strong>[Code Runner]</strong>:</p>
+<p><img src="images/1000000000000636000001F9E6EC2E6A.png" width="636" height="202" style="width:16.829cm;height:5.339cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000636000001F9E6EC2E6A.png" /></p>
+<ul>
+  <li>Depois de instalada a extensão <b>[Code-Runner] [1-5]</b>, é possível configurá-la com <b>[6-7] </b>(acima);
+  </li>
+</ul>
+
+<p><img src="images/10000000000005A0000002C975973F2B.png" width="576" height="285" style="width:15.242cm;height:7.549cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005A0000002C975973F2B.png" /></p>
+<ul>
+  <li>no <b>[1-2]</b>, os elementos de configuração do <b>[Code-Runner]</b>;
+  </li>
+  <li>em <b>[3]</b>, solicita-se que o terminal de saída seja limpo antes de cada execução;
+  </li>
+  <li>em <b>[4]</b>, localiza-se o elemento <b>[Executor Map] </b>que lista as ferramentas de execução de diferentes linguagens;
+  </li>
+  <li>em <b>[5-6]</b>, copia-se a configuração para a área de trabalho;
+  </li>
+  <li>em <b>[7-8]</b>, altera-se o ficheiro <b>[settings.json]</b>;
+  </li>
+</ul>
+
+<p><img src="images/100000000000061C000002732D031908.png" width="626" height="251" style="width:16.551cm;height:6.639cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000061C000002732D031908.png" /></p>
+<ul>
+  <li>em <b>[2]</b>, adiciona-se a vírgula após o último elemento do ficheiro <b>[settings.json] [1]</b>;
+  </li>
+  <li>no ficheiro <b>[3]</b>, cola-se o que foi copiado anteriormente do ficheiro <b>[5-6]</b>: trata-se da lista de comandos que permitem executar as diferentes linguagens suportadas pelo ficheiro <b>[VSCode]</b>;
+  </li>
+  <li>em <b>[4]</b>, o comando que permite executar os ficheiros JavaScript. Este só funciona se <b>[node] </b>estiver no PATH de <b>[VSCode]</b>. Se não for esse o caso, pode-se indicar o caminho completo do executável <b>[5]</b>;
+  </li>
+</ul>
+
+<p>Feito isto, guardemos a configuração (Ctrl-S). Com a extensão <strong>[Code Runner]</strong>, os ficheiros JavaScript podem ser executados com um clique direito no código <strong>[6]</strong> (acima):</p>
+<p><img src="images/10000000000006E50000023DEA861245.png" width="530" height="172" style="width:14.011cm;height:4.553cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006E50000023DEA861245.png" /></p>
+<h3 id="223-alguns-comandos-uteis-do-vscode">2.2.3. <span style="color: #4f81bd"><strong>Alguns comandos úteis do</strong> [VSCode]</span></h3>
+<ul>
+  <li>para formatar o seu código, clique com o botão direito do rato sobre ele <b>[1]</b>;
+  </li>
+  <li>para fechar as janelas abertas, clique com o botão direito do rato nos respetivos títulos <b>[2-3]</b>;
+  </li>
+</ul>
+
+<p><img src="images/1000000000000525000001F62A0320BB.png" width="527" height="201" style="width:13.942cm;height:5.309cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000525000001F62A0320BB.png" /></p>
+<ul>
+  <li>para exibir uma janela específica <b>[4-5]</b>;
+  </li>
+  <li>para guardar o seu projeto (Workspace) <b>[6-9] </b>;
+  </li>
+  <li>para guardar um projeto <b>[10-11]</b>;
+  </li>
+</ul>
+
+<p><img src="images/10000000000004EB00000246E74C9332.png" width="504" height="233" style="width:13.323cm;height:6.16cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004EB00000246E74C9332.png" /></p>
+<p><img src="images/100000000000050F000002E7917BC890.png" width="518" height="297" style="width:13.711cm;height:7.862cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000050F000002E7917BC890.png" /></p>
+<ul>
+  <li>para abrir um projeto <b>[11-16]</b>:
+  </li>
+</ul>
+
+<p><img src="images/10000000000005630000029E2E797027.png" width="552" height="268" style="width:14.593cm;height:7.093cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005630000029E2E797027.png" /></p>
+<ul>
+  <li>ver as extensões instaladas <b>[19-20]</b>:
+  </li>
+</ul>
+
+<p><img src="images/10000000000004EB0000020067EFF25E.png" width="504" height="205" style="width:13.323cm;height:5.42cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004EB0000020067EFF25E.png" /></p>
+<p>Dispomos agora de boas ferramentas para desenvolver em JavaScript. Vamos agora apresentar esta linguagem através de pequenos excertos de código. Como esta apresentação surge na sequência de um curso PHP, faremos, por vezes, comparações entre estas duas linguagens para destacar as diferenças entre elas.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Este curso-tutorial escrito por <strong>Serge Tahé</strong> é disponibilizado ao público de acordo com os termos da
+        <em>Licença Creative Commons Atribuição – Sem uso comercial –
+        Partilha nas mesmas condições 3.0 não adaptada</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>

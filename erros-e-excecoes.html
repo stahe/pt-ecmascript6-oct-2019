@@ -18,7 +18,7 @@
         <link rel="prev" href="as-funcoes.html">
       
       
-        <link rel="next" href="modulos-es6.html">
+        <link rel="next" href="os-modulos-es6.html">
       
       
         
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurar-um-ambiente-de-desenvolvimento.html" class="md-nav__link">
+      <a href="instalacao-de-um-ambiente-de-trabalho.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configurar um ambiente de desenvolvimento
+    2. Instalação de um ambiente de trabalho
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nocoes-basicas-de-javascript.html" class="md-nav__link">
+      <a href="os-fundamentos-do-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Noções básicas de JavaScript
+    3. Os fundamentos do JavaScript
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tabelas.html" class="md-nav__link">
+      <a href="as-tabelas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Tabelas
+    4. As tabelas
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="objetos-literais.html" class="md-nav__link">
+      <a href="os-objetos-literais.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Objetos literais
+    5. Os objetos literais
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strings.html" class="md-nav__link">
+      <a href="as-cadeias-de-caracteres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Strings
+    6. As cadeias de caracteres
   
 
     
@@ -626,14 +628,14 @@
   
   
     <li class="md-nav__item">
-      <a href="modulos-es6.html" class="md-nav__link">
+      <a href="os-modulos-es6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Módulos ES6
+    10. Os módulos ES6
   
 
     
@@ -680,14 +682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funcoes-http-do-javascript.html" class="md-nav__link">
+      <a href="as-funcoes-http-em-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Funções HTTP do JavaScript
+    12. As funções HTTP em JavaScript
   
 
     
@@ -707,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classes.html" class="md-nav__link">
+      <a href="as-classes.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Classes
+    13. As classes
   
 
     
@@ -774,34 +776,34 @@
   
 
 
-<p><a id="refheadingtoc2042493980233556"></a></p>
-<h1 id="9-erros-e-excecoes">9. <span style="color: #365f91">Erros e exceções</span></h1>
-<p><img src="images/10000000000000ED000000BDBBC75AB1.png" width="95" height="76" style="width:2.512cm;height:2.004cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000ED000000BDBBC75AB1.png" /></p>
-<p>O JavaScript não possui um sistema de tratamento de exceções muito sofisticado. No entanto, disponibiliza a instrução <strong>[throw]</strong>, que permite sinalizar um erro, bem como a estrutura try/catch/finally, que permite capturar esses erros.</p>
-<p><a id="refheadingtoc2042513980233556"></a></p>
+<p><span id="refheadingtoc2042493980233556" name="refheadingtoc2042493980233556" class="odt-bookmark-anchor"></span></p>
+<h1 id="9-erros-e-excecoes">9. <span style="color: #365f91"><strong>Erros e exceções</strong></span></h1>
+<p><img src="images/10000000000000ED000000BDBBC75AB1.png" width="95" height="76" style="width:2.512cm;height:2cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000ED000000BDBBC75AB1.png" /></p>
+<p>O JavaScript não possui um sistema de exceções muito avançado. No entanto, disponibiliza a instrução <strong>[throw],</strong> que permite sinalizar um erro, bem como a estrutura try / catch / finally, que permite interceptar esses erros.</p>
+<p><span id="refheadingtoc2042513980233556" name="refheadingtoc2042513980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="91-script-excep-01">9.1. <span style="color: #4f81bd">script [excep-01]</span></h2>
-<p>No script a seguir, vamos exibir a data atual no formato <strong>[horas:minutos:segundos:milissegundos]</strong>. Para isso, vamos usar uma biblioteca JavaScript chamada <strong>[moment.js]</strong>. Instalamo-la, como de costume, usando a ferramenta <strong>[npm]</strong>:</p>
-<p><img src="images/1000000000000580000001BB195119DB.png" width="563" height="177" style="width:14.9cm;height:4.688cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000580000001BB195119DB.png" /></p>
+<p>No script que se segue, vamos apresentar a data atual no formato <strong>[heures:minutes:secondes:millisecondes]</strong>. Para tal, vamos utilizar uma biblioteca jS denominada <strong>[moment.js]</strong>. Instalamo-la, como habitualmente, com a ferramenta <strong>[npm]</strong>:</p>
+<p><img src="images/1000000000000580000001BB195119DB.png" width="563" height="177" style="width:14.9cm;height:4.69cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000580000001BB195119DB.png" /></p>
 <p>O código do script é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// package moment</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// pacote moment</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> moment </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;moment&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>Para compreender como escrever a linha <strong>[import]</strong> na linha 4, podemos consultar a definição do módulo <strong>[moment]</strong>:</p>
-<p><img src="images/1000000000000580000001BB195119DB.png" width="563" height="177" style="width:14.9cm;height:4.688cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000580000001BB195119DB.png" /></p>
+<p>Para saber como escrever a linha <strong>[import]</strong> da linha 4, pode-se consultar a definição do módulo <strong>[moment]</strong>:</p>
+<p><img src="images/1000000000000580000001BB195119DB.png" width="563" height="177" style="width:14.9cm;height:4.69cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000580000001BB195119DB.png" /></p>
 <ul>
-  <li>em <b>[1-2]</b>, vamos para a definição do módulo;
+  <li>em <b>[1-2]</b>, acedemos à definição do módulo;
   </li>
-  <li>em <b>[3]</b>, temos um ficheiro TypeScript, não um ficheiro JavaScript. Em tempo de execução, este ficheiro TypeScript é compilado num ficheiro JavaScript antes de ser utilizado;
+  <li>em <b>[3]</b>, temos um ficheiro Typescript, não um ficheiro Javascript. Durante a execução, este ficheiro Typescript é compilado num ficheiro Javascript antes de ser utilizado;
   </li>
-  <li>em <b>[4]</b>, procuramos as instruções<b> [export] </b>(Ctrl-F);
+  <li>em <b>[4]</b>, procuramos as instruções <b>[export] </b>(Ctrl-F);
   </li>
-  <li>em <b>[5]</b>, a instrução exporta o objeto<b> [moment]</b>. Este pode ser importado em ES6 da seguinte forma:
+  <li>em <b>[5]</b>, a instrução exporta o objeto <b>[moment]</b>. Este pode ser importado para ES6 da seguinte forma:
   </li>
 </ul>
 
@@ -809,42 +811,42 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> moment </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;moment&#x27;</span><span style="color:#000000">;</span></span></span>
 </code></pre></div>
 
-<p>Pode utilizar qualquer nome para importar o objeto <strong>[moment]</strong>, por exemplo:</p>
+<p>É possível utilizar qualquer nome para importar o objeto <strong>[moment]</strong>, por exemplo:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> m </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;moment&#x27;</span><span style="color:#000000">;</span></span></span>
 </code></pre></div>
 
 <p>Voltemos ao código do script:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// package moment</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// pacote moment</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> moment </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;moment&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// try / catch / finally principle</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// princípio do try / catch / finally</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> (</span><span style="color:#0000ff">let</span><span style="color:#000000"> i = 0; i &lt; 10; i++) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// date - current time</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// data e hora do momento atual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">const</span><span style="color:#000000"> now = Date.now();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// format time to get milliseconds</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// formatação da hora para obter os milissegundos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">const</span><span style="color:#000000"> time = moment(now).format(</span><span style="color:#a31515">&quot;HH:mm:ss:SSS&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// milliseconds</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// os milissegundos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">const</span><span style="color:#000000"> milli = Number(time.substr(time.length - 3));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// exibição</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;--------------------itération n° &quot;</span><span style="color:#000000">, i, </span><span style="color:#a31515">&quot;à&quot;</span><span style="color:#000000">, time);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// number varies according to time of day</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// número que varia consoante a hora atual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">const</span><span style="color:#000000"> nbre = milli % 2;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> (nbre === 0) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// launch an error msg</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// enviar uma mensagem de erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">throw</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;erreur&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// if we&#x27;ve arrived here, there&#x27;s been no mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// se chegarmos aqui, significa que não houve erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#a31515">&quot;pas d&#x27;erreur&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  } </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// if we get here, it&#x27;s because there&#x27;s been a mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// se chegarmos aqui, é porque ocorreu um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#a31515">&quot;erreur1=&quot;</span><span style="color:#000000">, error);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  } </span><span style="color:#0000ff">finally</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// executed in all cases error or not</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// executado em todos os casos, haja ou não erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#a31515">&quot;finally&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
@@ -852,13 +854,13 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linha 4: importar a biblioteca<b> [moment]</b>;
+  <li>linha 4: importação da biblioteca <b>[moment]</b>;
   </li>
-  <li>O script executa um ciclo de 10 vezes (linha 7). Em cada iteração do ciclo, a hora atual é obtida no formato <b>[horas:minutos:segundos:milissegundos] </b>(linhas 8–13);
+  <li>o princípio do script consiste em executar um ciclo 10 vezes (linha 7). Em cada iteração do ciclo, obtém-se a hora atual no formato <b>[heures:minutes:secondes:millisecondes] </b>(linhas 8-13);
   </li>
-  <li>se o número de milissegundos for par, é exibida uma mensagem de erro (linhas 19–22);
+  <li>se o número de milissegundos for par, é exibida uma mensagem de erro (linhas 19-22);
   </li>
-  <li>O objetivo aqui é compreender como funciona o try / catch / finally
+  <li>o objetivo aqui é compreender o funcionamento do try / catch / finally
   </li>
 </ul>
 
@@ -897,66 +899,66 @@
 <span class="odt-code-line"><span class="odt-code-line-content">finally</span></span>
 </code></pre></div>
 
-<p>Podemos ver que a cláusula <strong>[finally]</strong> é sempre executada, quer haja um erro ou não.</p>
-<p><a id="refheadingtoc225364640539168"></a></p>
+<p>Vemos que a cláusula <strong>[finally]</strong> é sempre executada, quer haja erro ou não.</p>
+<p><span id="refheadingtoc225364640539168" name="refheadingtoc225364640539168" class="odt-bookmark-anchor"></span></p>
 <h2 id="92-script-excep-02">9.2. <span style="color: #4f81bd">script [excep-02]</span></h2>
-<p>Este script demonstra que a instrução <strong>[throw]</strong> pode lançar qualquer tipo de dados e que esses dados são totalmente capturados pela cláusula <strong>[catch]</strong>.</p>
+<p>Este script, que a instrução <strong>[throw]</strong> pode lançar com qualquer tipo de dados, é recuperado na íntegra pela cláusula <strong>[catch]</strong>.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// you can &quot;throw&quot; just about anything to signal an error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// é possível «lançar» (throw) praticamente qualquer coisa para sinalizar um erro</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> i = 0;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;--------------------essai n° &quot;</span><span style="color:#000000">, i);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// launch a string</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// lançar uma cadeia de caracteres</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">throw</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;msg d&#x27;erreur&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">} </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// there has been a mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ocorreu um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;erreur=</span><span style="font-weight:bold;color:#a31515">[&quot;, error, &quot;]</span><span style="color:#a31515">, type=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (error));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// launch a table</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// gerar uma tabela</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;--------------------essai n° &quot;</span><span style="color:#000000">, i);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">throw</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#000000">[1, 2, 3]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">} </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// there has been a mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ocorreu um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;erreur=</span><span style="font-weight:bold;color:#a31515">[&quot;, error, &quot;]</span><span style="color:#a31515">, type=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (error));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// launch a literal object</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// lançar um objeto literal</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;--------------------essai n° &quot;</span><span style="color:#000000">, i);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">throw</span><span style="color:#000000"> { nom: </span><span style="color:#a31515">&quot;hercule&quot;</span><span style="color:#000000">, pays: </span><span style="color:#a31515">&quot;grèce antique&quot;</span><span style="color:#000000"> }</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">} </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// there has been a mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ocorreu um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;erreur=</span><span style="font-weight:bold;color:#a31515">[&quot;, error, &quot;]</span><span style="color:#a31515">, type=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (error));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// lancer un type Error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// lançar um tipo Error</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;--------------------essai n° &quot;</span><span style="color:#000000">, i);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">throw</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> Error(</span><span style="color:#a31515">&quot;erreur de connexion au réseau&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">} </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// there has been a mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ocorreu um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;erreur=</span><span style="font-weight:bold;color:#a31515">[&quot;, error, &quot;]</span><span style="color:#a31515">, type=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (error));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// lancer un type Error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// lançar um tipo Error</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;--------------------essai n° &quot;</span><span style="color:#000000">, i);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">throw</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> Error(</span><span style="color:#a31515">&quot;erreur de connexion au réseau&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">} </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// there has been an error - the message is in [error.message]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// ocorreu um erro - a mensagem encontra-se em [error.message]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;erreur.message=</span><span style="font-weight:bold;color:#a31515">[&quot;, error.message, &quot;]</span><span style="color:#a31515">, type(error)=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (error));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linhas 35, 44: <b>[Error] </b>é uma classe JavaScript cujo construtor aceita uma mensagem de erro como primeiro parâmetro opcional. Esta mensagem pode ser recuperada a partir da propriedade<b> [Error.message] </b>(linha 47);
+  <li>linhas 35, 44: <b>[Error] </b>é uma classe JavaScript cujo construtor aceita, como primeiro parâmetro opcional, uma mensagem de erro. Esta mensagem pode ser recuperada na propriedade <b>[Error.message] </b>(linha 47);
   </li>
-  <li>Existem outras classes além de <b>[Error] </b>que podem sinalizar um erro: [EvalError, InternalError, RangeError, ReferenceError, SyntaxError, TypeError, URIError);
+  <li>existem outras classes além de <b>[Error] </b>para sinalizar um erro: [EvalError, InternalError, RangeError, ReferenceError, SyntaxError,  TypeError, URIError);
   </li>
 </ul>
 
@@ -985,26 +987,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content">erreur.message=<span style="font-weight:bold">[ erreur de connexion au réseau ]</span>, type(error)= object</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc225366640539168"></a></p>
+<p><span id="refheadingtoc225366640539168" name="refheadingtoc225366640539168" class="odt-bookmark-anchor"></span></p>
 <h2 id="93-script-excep-03">9.3. <span style="color: #4f81bd">script [excep-03]</span></h2>
-<p>Este script demonstra que, dentro de um <strong>[catch]</strong>, é possível distinguir o tipo da instância <strong>[Error]</strong> interceptada pelo <strong>[catch]</strong>:</p>
+<p>Este script demonstra que, num <strong>[catch]</strong>, é possível distinguir o tipo de instância <strong>[Error]</strong> interceptada pelo <strong>[catch]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// package moment</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// pacote moment</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> moment </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;moment&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// differentiate the Error instance received in a [catch]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// diferenciar a instância de Error recebida em um [catch]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> (</span><span style="color:#0000ff">let</span><span style="color:#000000"> i = 0; i &lt; 10; i++) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// date - current time</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// data e hora do momento atual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">const</span><span style="color:#000000"> now = Date.now();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// format time to get milliseconds</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// formatação da hora para obter os milissegundos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">const</span><span style="color:#000000"> time = moment(now).format(</span><span style="color:#a31515">&quot;HH:mm:ss:SSS&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// milliseconds</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// os milissegundos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">const</span><span style="color:#000000"> milli = Number(time.substr(time.length - 3));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;--------------------itération n° &quot;</span><span style="color:#000000">, i);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">try</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// nbre [0, 1, 2]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// número [0, 1, 2]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">const</span><span style="color:#000000"> nbre = milli % 3;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">switch</span><span style="color:#000000"> (nbre) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">case</span><span style="color:#000000"> 0:</span></span></span>
@@ -1015,7 +1017,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">throw</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> EvalError(</span><span style="color:#a31515">&quot;erreur 3&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  } </span><span style="color:#0000ff">catch</span><span style="color:#000000"> (error) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// there has been a mistake</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ocorreu um erro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> (error </span><span style="color:#0000ff">instanceof</span><span style="color:#000000"> ReferenceError) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      console.log(</span><span style="color:#a31515">&quot;ReferenceError :&quot;</span><span style="color:#000000">, error.message);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    } </span><span style="color:#0000ff">else</span><span style="color:#000000"> {</span></span></span>

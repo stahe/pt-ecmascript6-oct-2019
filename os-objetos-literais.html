@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-ecmascript6-oct-2019/objetos-literais.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-ecmascript6-oct-2019/os-objetos-literais.html">
       
       
-        <link rel="prev" href="tabelas.html">
+        <link rel="prev" href="as-tabelas.html">
       
       
-        <link rel="next" href="strings.html">
+        <link rel="next" href="as-cadeias-de-caracteres.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>5. Objetos literais - Introdução à linguagem ECMASCRIPT 6 através de exemplos</title>
+        <title>5. Os objetos literais - Introdução à linguagem ECMASCRIPT 6 através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#5-objetos-literais" class="md-skip">
+        <a href="#5-os-objetos-literais" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              5. Objetos literais
+              5. Os objetos literais
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurar-um-ambiente-de-desenvolvimento.html" class="md-nav__link">
+      <a href="instalacao-de-um-ambiente-de-trabalho.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configurar um ambiente de desenvolvimento
+    2. Instalação de um ambiente de trabalho
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nocoes-basicas-de-javascript.html" class="md-nav__link">
+      <a href="os-fundamentos-do-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Noções básicas de JavaScript
+    3. Os fundamentos do JavaScript
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tabelas.html" class="md-nav__link">
+      <a href="as-tabelas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Tabelas
+    4. As tabelas
   
 
     
@@ -427,7 +429,7 @@
   <span class="md-ellipsis">
     
   
-    5. Objetos literais
+    5. Os objetos literais
   
 
     
@@ -438,14 +440,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="objetos-literais.html" class="md-nav__link md-nav__link--active">
+      <a href="os-objetos-literais.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Objetos literais
+    5. Os objetos literais
   
 
     
@@ -559,10 +561,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#59-conclusao" class="md-nav__link">
+  <a href="#59-conclusion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.9. Conclusão
+        5.9. Conclusion
       
     </span>
   </a>
@@ -584,14 +586,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strings.html" class="md-nav__link">
+      <a href="as-cadeias-de-caracteres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Strings
+    6. As cadeias de caracteres
   
 
     
@@ -692,14 +694,14 @@
   
   
     <li class="md-nav__item">
-      <a href="modulos-es6.html" class="md-nav__link">
+      <a href="os-modulos-es6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Módulos ES6
+    10. Os módulos ES6
   
 
     
@@ -746,14 +748,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funcoes-http-do-javascript.html" class="md-nav__link">
+      <a href="as-funcoes-http-em-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Funções HTTP do JavaScript
+    12. As funções HTTP em JavaScript
   
 
     
@@ -773,14 +775,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classes.html" class="md-nav__link">
+      <a href="as-classes.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Classes
+    13. As classes
   
 
     
@@ -840,33 +842,33 @@
   
 
 
-<p><a id="refheadingtoc2042093980233556"></a></p>
-<h1 id="5-objetos-literais">5. <span style="color: #365f91">Objetos literais</span></h1>
-<p>Aqui, referimo-nos aos objetos definidos literalmente no código como «objetos literais». O JavaScript possui o conceito de classes e objetos de instância de classe. Portanto, este não é o tipo de objeto que estamos a discutir agora.</p>
-<p><img src="images/10000000000000D400000142997DBFD1.png" width="85" height="129" style="width:2.24cm;height:3.403cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D400000142997DBFD1.png" /></p>
-<p><a id="refheadingtoc2042113980233556"></a></p>
+<p><span id="refheadingtoc2042093980233556" name="refheadingtoc2042093980233556" class="odt-bookmark-anchor"></span></p>
+<h1 id="5-os-objetos-literais">5. <span style="color: #365f91"><strong>Os objetos literais</strong></span></h1>
+<p>Chamamos aqui de «objetos literais» os objetos definidos literalmente no código. O JavaScript tem o conceito de classe e de objeto instância de classe. Não é, portanto, deste tipo de objeto que estamos a falar agora.</p>
+<p><img src="images/10000000000000D400000142997DBFD1.png" width="85" height="129" style="width:2.24cm;height:3.41cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D400000142997DBFD1.png" /></p>
+<p><span id="refheadingtoc2042113980233556" name="refheadingtoc2042113980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="51-script-obj-01">5.1. <span style="color: #4f81bd"><strong>script</strong> [obj-01]</span></h2>
-<p>Apresentamos aqui as propriedades básicas dos objetos literais. A principal é que o objeto é manipulado através de um ponteiro.</p>
+<p>Apresentamos aqui as principais propriedades dos objetos literais. A principal é que o objeto é manipulado através de um ponteiro.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// an empty object</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// um objeto vazio</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj1={};</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// object properties can be dynamically created</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// é possível criar dinamicamente as propriedades do objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">obj1.prop1=</span><span style="color:#a31515">&quot;abcd&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&#x27;obj1=&#x27;</span><span style="color:#000000">,obj1);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// other property</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// outra propriedade</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">obj1.prop2=<span style="font-weight:bold">[1,2,3]</span>;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;obj1=&quot;</span><span style="color:#000000">,obj1);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// another property with a different notation</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// outra propriedade com uma notação diferente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">obj1</span><span style="font-weight:bold;color:#000000">[&#x27;prop3&#x27;]</span><span style="color:#000000">=</span><span style="color:#0000ff">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;obj1=&quot;</span><span style="color:#000000">,obj1);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// obj1 is a reference to the object (pointer), not the object itself</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// obj1 é uma referência ao objeto (ponteiro), não o próprio objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj2=obj1;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// obj2 and obj1 point to the same object</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// obj2 e obj1 apontam para o mesmo objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">obj2.prop1=</span><span style="color:#a31515">&quot;xyzt&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;obj1=&quot;</span><span style="color:#000000">,obj1);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;obj2=&quot;</span><span style="color:#000000">,obj2);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// properties can be variables</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// as propriedades podem ser variáveis</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> var1=</span><span style="color:#a31515">&#x27;prop1&#x27;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&#x27;prop1=&#x27;</span><span style="color:#000000">,obj1</span><span style="font-weight:bold;color:#000000">[var1]</span><span style="color:#000000">);</span></span></span>
 </code></pre></div>
@@ -884,21 +886,22 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>Linha 3 do código: Um objeto é manipulado através de um ponteiro. Portanto, <b>[obj1] </b>é um ponteiro. A modificação do objeto para o qual o ponteiro aponta não altera o próprio ponteiro <b>[obj1]</b>. É por isso que, tal como acontece com as matrizes, uma referência a um objeto é declarada utilizando a palavra-chave<b> [const]</b>;
+  <li>linha 3 do código: um objeto é manipulado através de um ponteiro. Portanto, <b>[obj1] </b>é um ponteiro. Alterar o objeto apontado não altera o ponteiro <b>[obj1]</b>. É por isso que, tal como acontece com os tabuletos, é declarada uma referência de objeto com a palavra-chave <b>[const]</b>;
   </li>
-  <li>Linha 6 do código: Tal como acontece com as matrizes, <b>[console.log] </b>pode apresentar objetos;
+  <li>linha 6 do código: tal como acontece com os tabuletos, <b>[console.log] </b>sabe apresentar objetos;
   </li>
-  <li>Linha 11 do código: obj1.prop3 pode ser reescrito como obj1.<b>[‘prop3’]</b>. Esta última notação é útil quando ‘prop3’ é, na verdade, uma variável (linhas 20–21);
+  <li>linha 11 do código: obj1.prop3 pode ser reescrito como obj1.<b>[‘prop3’]</b>. Esta última notação é útil quando «prop3» é, na verdade, uma variável (linhas 20-21);
   </li>
-  <li>linhas 13–18 do código: mostram que a instrução <b>[obj2=obj1] </b>é uma cópia da referência ao objeto e não do próprio objeto;
+  <li>linhas 13-18 do código: mostram que a instrução <b>[obj2=obj1] </b>é uma cópia por referência do objeto e não do próprio objeto;
   </li>
 </ul>
-<p><a id="refheadingtoc2042133980233556"></a></p>
+
+<p><span id="refheadingtoc2042133980233556" name="refheadingtoc2042133980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="52-script-obj-02">5.2. <span style="color: #4f81bd"><strong>script</strong> [obj-02]</span></h2>
-<p>Este script demonstra que as propriedades de um objeto podem ter um objeto como seu valor. Isto resulta em objetos de vários níveis. Também apresentamos o objeto global <strong>[JSON],</strong> que permite conversões de objeto para string e de string para objeto.</p>
+<p>Este script mostra que as propriedades de um objeto podem ter como valor um objeto. Temos, assim, objetos multiníveis. Introduzimos também o objeto global <strong>[JSON],</strong> que permite efetuar conversões objeto ↔ cadeia de caracteres.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// a multi-level object</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// um objeto com vários níveis</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> personne = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  prénom: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  âge: 12,</span></span>
@@ -911,27 +914,27 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    âge: 42</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// access to properties</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// acesso às propriedades</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;prénom personne=&quot;</span><span style="color:#000000">, personne.prénom);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;prénom mère=&quot;</span><span style="color:#000000">, personne.mère.prénom);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">personne.mère.âge = 40;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;âge mère=&quot;</span><span style="color:#000000">, personne.mère.âge);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// console.log can display objects</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// console.log sabe apresentar objetos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;personne=&quot;</span><span style="color:#000000">, personne);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;mère=&quot;</span><span style="color:#000000">, personne.mère);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// you can also display the jSON string of the</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// também é possível exibir a cadeia jSON do objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> json = JSON.stringify(personne);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;jSON=&quot;</span><span style="color:#000000">, json);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// you can reread the jSON</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// é possível ler novamente o jSON</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> personne2 = JSON.parse(json);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;père=&quot;</span><span style="color:#000000">, personne2.père);</span></span></span>
 </code></pre></div>
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linha 24: conversão de um objeto JavaScript numa cadeia JSON;
+  <li>linha 24: transformação de um objeto JavaScript numa cadeia de caracteres jSON;
   </li>
-  <li>linha 27: conversão de uma string JSON num objeto JavaScript;
+  <li>linha 27: transformação de uma cadeia de caracteres jSON num objeto JavaScript;
   </li>
 </ul>
 
@@ -942,9 +945,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content">prénom mère= micheline</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">âge mère= 40</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">personne= { &#x27;prénom&#x27;: &#x27;martin&#x27;,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;âge&#x27;: 12,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;père&#x27;: { &#x27;prénom&#x27;: &#x27;paul&#x27;, &#x27;âge&#x27;: 45 },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;mère&#x27;: { &#x27;prénom&#x27;: &#x27;micheline&#x27;, &#x27;âge&#x27;: 40 } }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;idade&#x27;: 12,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;pai&#x27;: { &#x27;nome&#x27;: &#x27;paul&#x27;, &#x27;idade&#x27;: 45 },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;mãe&#x27;: { &#x27;nome&#x27;: &#x27;micheline&#x27;, &#x27;idade&#x27;: 40 } }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">mère= { &#x27;prénom&#x27;: &#x27;micheline&#x27;, &#x27;âge&#x27;: 40 }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">jSON= {&quot;prénom&quot;:&quot;martin&quot;,&quot;âge&quot;:12,&quot;père&quot;:{&quot;prénom&quot;:&quot;paul&quot;,&quot;âge&quot;:45},&quot;mère&quot;:{&quot;prénom&quot;:&quot;micheline&quot;,&quot;âge&quot;:40}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">père= { &#x27;prénom&#x27;: &#x27;paul&#x27;, &#x27;âge&#x27;: 45 }</span></span>
@@ -952,15 +955,16 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linha 10: numa cadeia JSON, as propriedades devem estar entre aspas, tal como os valores das cadeias;
+  <li>linha 10: numa cadeia de caracteres jSON, as propriedades têm de estar entre aspas, tal como os valores do tipo cadeia de caracteres;
   </li>
 </ul>
-<p><a id="refheadingtoc2042153980233556"></a></p>
+
+<p><span id="refheadingtoc2042153980233556" name="refheadingtoc2042153980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="53-script-obj-03">5.3. <span style="color: #4f81bd"><strong>script</strong> [obj-03]</span></h2>
-<p>Este script apresenta o conceito de getters e setters para a propriedade de um objeto:</p>
+<p>Este script introduz o conceito de getter/setter de uma propriedade de um objeto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// object getters and setters</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// getters e setters de um objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> personne = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">get</span><span style="color:#000000"> nom() {</span></span></span>
@@ -977,26 +981,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">personne.nom = </span><span style="color:#a31515">&quot;Hercule&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// getter</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(personne.nom);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the object itself</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// o próprio objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;personne=&quot;</span><span style="color:#000000">, personne);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// this does not prevent direct access to property [_nom]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// isso não impede o acesso direto à propriedade [_nom]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">personne._nom = </span><span style="color:#a31515">&quot;xyz&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;personne=&quot;</span><span style="color:#000000">, personne);</span></span></span>
 </code></pre></div>
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linhas 5–7: definição de um <b>[getter]</b>, uma função que geralmente devolve o valor da propriedade de um objeto, mas que, na verdade, pode devolver qualquer coisa. A palavra-chave <b>[function] </b>é substituída pela palavra-chave <b>[get]</b>;
+  <li>linhas 5-7: definição de uma função <b>[getter]</b>, que geralmente devolve o valor de uma propriedade do objeto, mas que, na verdade, pode devolver qualquer coisa. A palavra-chave <b>[function] </b>é substituída pela palavra-chave <b>[get]</b>;
   </li>
-  <li>linha 7: o getter retorna a propriedade<b> [_name]</b>. Note que esta propriedade não precisa de ser declarada;
+  <li>linha 7: o getter devolve a propriedade <b>[_nom]</b>. Vê-se que esta não precisa de ser declarada;
   </li>
-  <li>linhas 10–13: definição de um <b>[setter]</b>, uma função que geralmente atribui o valor recebido a uma propriedade do objeto, mas que, na verdade, pode fazer qualquer coisa. A palavra-chave <b>[function] </b>é substituída pela palavra-chave <b>[set]</b>. O <b>[setter] </b>pode ser usado para validar o valor passado como parâmetro ao <b>[setter]</b>;
+  <li>linhas 10-13: definição de uma função <b>[setter]</b>, que normalmente atribui o valor recebido a uma propriedade do objeto, mas que, na verdade, pode fazer qualquer coisa. A palavra-chave <b>[function] </b>é substituída pela palavra-chave <b>[set]</b>. A função <b>[setter] </b>pode ser utilizada para verificar a validade do valor passado como parâmetro à função <b>[setter]</b>;
   </li>
-  <li>linha 16: a função<b> [set name] </b>será chamada implicitamente;
+  <li>linha 16: a função <b>[set nom] </b>será chamada implicitamente;
   </li>
-  <li>linha 18: a função<b> [get name] </b>será chamada implicitamente;
+  <li>linha 18: a função <b>[get nom] </b>será chamada implicitamente;
   </li>
-  <li>linha 22: mostra que o uso de getters/setters depende do critério do programador. Se o programador souber o nome da propriedade gerida por eles, pode aceder-lhe diretamente;
+  <li>linha 22: mostra que a utilização dos getter/setter depende da boa vontade do programador. Se este conhecer o nome da propriedade gerida por estes, pode aceder-lhe diretamente;
   </li>
 </ul>
 
@@ -1010,36 +1014,36 @@
 <span class="odt-code-line"><span class="odt-code-line-content">personne= { nom: <span style="font-weight:bold">[Getter/Setter]</span>, _nom: &#x27;xyz&#x27; }</span></span>
 </code></pre></div>
 
-<p>Observe as linhas 5–6: <strong>[console.log]</strong> também exibe propriedades que são funções.</p>
-<p><a id="refheadingtoc2042173980233556"></a></p>
+<p>Note-se, nas linhas 5-6, que <strong>[console.log]</strong> também apresenta as propriedades que são funções.</p>
+<p><span id="refheadingtoc2042173980233556" name="refheadingtoc2042173980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="54-script-obj-04">5.4. <span style="color: #4f81bd"><strong>script</strong> [obj-04]</span></h2>
 <p>Este script mostra três formas de escrever os nomes das propriedades de um objeto e duas formas de aceder às mesmas.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// object property names may be literal [name], surrounded by apostrophes [&#x27;name&#x27;], or may have a double quotation mark [&#x27;name&#x27;]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// or quotation marks [&quot;name&quot;]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// literal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// os nomes das propriedades de um objeto  podem ser literais [nom], estar entre apóstrofos [&#x27;nom&#x27;]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// ou entre aspas duplas [&quot;nom&quot;]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// literais</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj1 = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  nom: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  prénom: </span><span style="color:#a31515">&quot;jean&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;prénom=&quot;</span><span style="color:#000000">, obj1.prénom);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// surrounded by apostrophes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// entre apóstrofos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj2 = {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&#x27;nom&#x27;: &quot;martin&quot;,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&#x27;prénom&#x27;: &quot;jean&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&#x27;nome&#x27;: &quot;martin&quot;,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&#x27;apelido&#x27;: &quot;jean&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;nom=&quot;</span><span style="color:#000000">, obj2.nom);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// surrounded by quotation marks</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// entre aspas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj3 = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#a31515">&quot;prénom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;jean&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// two possible syntaxes for accessing the [name] property</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// duas sintaxes possíveis para aceder à propriedade [nom]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;nom=&quot;</span><span style="color:#000000">, obj3.nom);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;nom=&quot;</span><span style="color:#000000">, obj3</span><span style="font-weight:bold;color:#000000">[&#x27;nom&#x27;]</span><span style="color:#000000">);</span></span></span>
 </code></pre></div>
@@ -1053,15 +1057,15 @@
 <span class="odt-code-line"><span class="odt-code-line-content">nom= martin</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042193980233556"></a></p>
+<p><span id="refheadingtoc2042193980233556" name="refheadingtoc2042193980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="55-script-obj-05">5.5. <span style="color: #4f81bd"><strong>script</strong> [obj-05]</span></h2>
-<p>O script mostra que as propriedades de um objeto literal podem ser funções. Isto é muito semelhante a um objeto de instância de classe, que possui propriedades e métodos.</p>
+<p>O script mostra que as propriedades de um objeto literal podem ser funções. Estamos, assim, muito próximos do objeto instância de classe, onde temos propriedades e métodos.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// an object can have properties of type [function]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// um objeto pode ter propriedades do tipo [function]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> personne = {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// properties</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// propriedades</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  prénom: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  âge: 12,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  père: {</span></span>
@@ -1072,19 +1076,19 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    prénom: </span><span style="color:#a31515">&quot;micheline&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    âge: 42</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// method</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// método</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  toString: </span><span style="color:#0000ff">function</span><span style="color:#000000"> () {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> JSON.stringify(</span><span style="color:#0000ff">this</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilização</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;personne=&quot;</span><span style="color:#000000">, personne);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;personne.toString=&quot;</span><span style="color:#000000">, personne.toString());</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linhas 17–19: um método interno do objeto. Neste método, acedemos às propriedades do objeto utilizando a palavra-chave <b>[this] </b>(linha 18). <b>[this] </b>refere-se ao próprio objeto, e <b>[this.firstName] </b>refere-se à sua propriedade<b> [firstName]</b>;
+  <li>linhas 17-19: um método interno do objeto. Neste método, acede-se às propriedades do objeto através da palavra-chave <b>[this] </b>(linha 18). <b>[this] </b>designa o próprio objeto, <b>[this.prénom]</b>, a propriedade <b>[prénom] </b>deste;
   </li>
 </ul>
 
@@ -1092,22 +1096,22 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#316bcd">[Running]</span><span style="color:#a31515"> C:\myprograms\laragon-lite\bin\nodejs\node-v10\node.exe &quot;c:\Temp\19-09-01\javascript\objets\obj-05.js&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">personne= { &#x27;prénom&#x27;: &#x27;martin&#x27;,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;âge&#x27;: 12,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;père&#x27;: { &#x27;prénom&#x27;: &#x27;paul&#x27;, &#x27;âge&#x27;: 45 },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;mère&#x27;: { &#x27;prénom&#x27;: &#x27;micheline&#x27;, &#x27;âge&#x27;: 42 },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;idade&#x27;: 12,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;pai&#x27;: { &#x27;nome&#x27;: &#x27;paul&#x27;, &#x27;idade&#x27;: 45 },</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;mãe&#x27;: { &#x27;nome&#x27;: &#x27;micheline&#x27;, &#x27;idade&#x27;: 42 },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">toString: <span style="font-weight:bold">[Function: toString]</span> }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">personne.toString= {&quot;prénom&quot;:&quot;martin&quot;,&quot;âge&quot;:12,&quot;père&quot;:{&quot;prénom&quot;:&quot;paul&quot;,&quot;âge&quot;:45},&quot;mère&quot;:{&quot;prénom&quot;:&quot;micheline&quot;,&quot;âge&quot;:42}}</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042213980233556"></a></p>
+<p><span id="refheadingtoc2042213980233556" name="refheadingtoc2042213980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="56-script-obj-06">5.6. <span style="color: #4f81bd"><strong>script</strong> [obj-06]</span></h2>
-<p>Este script demonstra como aceder às propriedades de um objeto quando os seus nomes não são conhecidos antecipadamente.</p>
+<p>Este script mostra como aceder às propriedades de um objeto quando não se conhece previamente o nome dessas propriedades.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// an object can have properties of type [function]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// um objeto pode ter propriedades do tipo [function]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> personne = {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// properties</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// propriedades</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  prénom: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  âge: 12,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  père: {</span></span>
@@ -1118,15 +1122,15 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    prénom: </span><span style="color:#a31515">&quot;micheline&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    âge: 42</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// method</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// método</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  toString: </span><span style="color:#0000ff">function</span><span style="color:#000000"> () {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> JSON.stringify(</span><span style="color:#0000ff">this</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilização</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(personne);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// properties</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// propriedades</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;-----------------------&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> (</span><span style="color:#0000ff">const</span><span style="color:#000000"> key </span><span style="color:#0000ff">in</span><span style="color:#000000"> personne) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">if</span><span style="color:#000000"> (personne.hasOwnProperty(key)) {</span></span></span>
@@ -1134,7 +1138,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(key, </span><span style="color:#a31515">&quot;=&quot;</span><span style="color:#000000">, element);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// to escape the eslint warning (1)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// para evitar o aviso do ESLint (1)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;-----------------------&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> (</span><span style="color:#0000ff">const</span><span style="color:#000000"> key </span><span style="color:#0000ff">in</span><span style="color:#000000"> personne) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">if</span><span style="color:#000000"> (Object.prototype.hasOwnProperty.call(personne, key)) {</span></span></span>
@@ -1142,7 +1146,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(key, </span><span style="color:#a31515">&quot;=&quot;</span><span style="color:#000000">, element);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// to escape the eslint warning (2)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// para evitar o aviso do ESLint (2)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;-----------------------&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> (</span><span style="color:#0000ff">const</span><span style="color:#000000"> key </span><span style="color:#0000ff">in</span><span style="color:#000000"> personne) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// eslint-disable-next-line no-prototype-builtins</span></span></span>
@@ -1155,48 +1159,49 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linhas 26–31: o código que recupera a lista de propriedades (excluindo métodos) de um objeto. Este código aciona um aviso do ESLint:
+  <li>linhas 26-31: o código que permite obter a lista de propriedades, sem os métodos, de um objeto. Este código é objeto de um aviso de ESLint:
   </li>
 </ul>
 
-<p><img src="images/1000000000000687000002662860A8EF.png" width="501" height="184" style="width:13.259cm;height:4.872cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000687000002662860A8EF.png" /></p>
+<p><img src="images/1000000000000687000002662860A8EF.png" width="501" height="184" style="width:13.259cm;height:4.881cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000687000002662860A8EF.png" /></p>
 <ul>
-  <li>linhas 32–39: o código que nos permite ignorar o aviso do ESLint. Utilizamos o protótipo da classe<b> [Object]</b>;
+  <li>linhas 32-39: o código que permite contornar o aviso de ESLint. Recorre-se ao protótipo da classe <b>[Object]</b>;
   </li>
-  <li>linhas 41–47: ou podemos simplesmente desativar o aviso (linha 43);
+  <li>linhas 41-47: ou simplesmente desativamos o aviso (linha 43);
   </li>
 </ul>
-<p><a id="refheadingtoc5458631626043720"></a></p>
+
+<p><span id="refheadingtoc5458631626043720" name="refheadingtoc5458631626043720" class="odt-bookmark-anchor"></span></p>
 <h2 id="57-script-obj-07">5.7. <span style="color: #4f81bd">script [obj-07]</span></h2>
-<p>O script [obj-07] demonstra a capacidade de destruir um objeto:</p>
+<p>O script [obj-07] mostra a possibilidade de desestruturar um objeto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// destructuring</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// literal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// desestruturação</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// literais</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj1 = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  nom: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  prénom: </span><span style="color:#a31515">&quot;jean&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// destructuring obj1 into variables [n,p]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// desestruturação de obj1 em variáveis [n,p]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> { nom: n, prénom: p } = obj1;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;n=&quot;</span><span style="color:#000000">, n, </span><span style="color:#a31515">&quot;p=&quot;</span><span style="color:#000000">, p);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// destructure obj1 in variables [n2,p2]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// desestruturação de obj1 em variáveis [n2,p2]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> f({ nom: n2, prénom: p2 }) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;f-n2=&quot;</span><span style="color:#000000">, n2, </span><span style="color:#a31515">&quot;f-p2=&quot;</span><span style="color:#000000">, p2);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f(obj1);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// destructuring obj1 into variables [last name,first name]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// desestruturação de obj1 em variáveis [nom,prénom]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> g({ nom: nom, prénom: prénom }) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;g-nom=&quot;</span><span style="color:#000000">, nom, </span><span style="color:#a31515">&quot;g-prénom=&quot;</span><span style="color:#000000">, prénom);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">g(obj1);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// destructuring obj1 into variables [last name,first name]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// with shortened notation equivalent to h({name:surname,firstname:firstname})</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// desestruturação de obj1 em variáveis [nom,prénom]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// com notação abreviada equivalente a h({nome:nome,apelido:apelido})</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> h({ nom, prénom }) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;h-nom=&quot;</span><span style="color:#000000">, nom, </span><span style="color:#a31515">&quot;h-prénom=&quot;</span><span style="color:#000000">, prénom);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
@@ -1205,7 +1210,7 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>linha 11: as chaves {} permitem a desestruturação. A sintaxe
+  <li>linha 11: são as chaves {} que permitem a desestruturação. A sintaxe
   </li>
 </ul>
 
@@ -1213,22 +1218,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> { nom: n, prénom: p } = obj1</span></span></span>
 </code></pre></div>
 
-<p>cria duas variáveis [n] e [p] e é equivalente a:</p>
+<p>cria duas variáveis, [n] e [p], e é equivalente a:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> </span><span style="color:#000000">n</span><span style="color:#000000"> = obj1.nom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> p = obj1.prénom</span></span></span>
 </code></pre></div>
 
-<p>A declaração poderia ser escrita da seguinte forma:</p>
+<p>A declaração poderia ser lida da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> { nom =&gt; n, prénom =&gt; p } = obj1</span></span></span>
 </code></pre></div>
 
-<p>para indicar que os valores dos atributos [lastName, firstName] são atribuídos às variáveis [n, p];</p>
+<p>para recordar que os valores dos atributos [nom, prénom] são atribuídos às variáveis [n, p];</p>
 <ul>
-  <li>a operação de desestruturação é repetida nas linhas 15, 21 e 28. Em cada uma delas, a presença de chaves {} indica que um objeto será desestruturado em variáveis;
+  <li>a operação de desestruturação repete-se nas linhas 15, 21 e 28. Em cada caso, é a presença das chaves {} que indica que haverá desestruturação de um objeto em variáveis;
   </li>
-  <li>A linha 28 pode ser confusa. É uma forma abreviada da notação:
+  <li>a linha 28 pode ser confusa. Trata-se de um atalho para a notação:
   </li>
 </ul>
 
@@ -1245,29 +1250,29 @@
 <a id="__codelineno-0-3" name="__codelineno-0-3"></a>g-nom= martin g-prénom= jean
 <a id="__codelineno-0-4" name="__codelineno-0-4"></a>h-nom= martin h-prénom= jean
 </code></pre></div></td></tr></table></div>
-<p><a id="refheadingtoc5458651626043720"></a></p>
+<p><span id="refheadingtoc5458651626043720" name="refheadingtoc5458651626043720" class="odt-bookmark-anchor"></span></p>
 <h2 id="58-script-obj-08">5.8. <span style="color: #4f81bd">script [obj-08]</span></h2>
 <p>O script [obj-08] mostra como obter uma cópia de um objeto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// object cloning</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// clonagem de objetos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj1 = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  nom: </span><span style="color:#a31515">&quot;martin&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  prénom: </span><span style="color:#a31515">&quot;jean&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// clone (copy) of obj1 with the spread operator</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// clona (copia) obj1 com o operador de expansão</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj2 = { ...obj1 }</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// checks</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// obj2 points to a copy of obj1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// verificações</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// obj2 aponta para uma cópia de obj1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;obj2===obj1 :&quot;</span><span style="color:#000000">, obj1 === obj2)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;obj2=&quot;</span><span style="color:#000000">, obj2)</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 10: a operação para copiar o objeto [obj1]. O operador ... é chamado de operador de expansão;
+  <li>linha 10: a operação de cópia do objeto [obj1]. O operador ... é denominado operador de spread;
   </li>
 </ul>
 
@@ -1279,13 +1284,13 @@
 <ul>
   <li>linha 1: mostra que as referências [obj1] e [obj2] não apontam para o mesmo objeto;
   </li>
-  <li>linha 2: mostra que o objeto apontado por [obj2] é uma cópia do objeto apontado por [obj1];
+  <li>linha 2: mostra que o objeto a que aponta [obj2] é uma cópia do objeto a que aponta [obj1];
   </li>
 </ul>
 
-<p><a id="refheadingtoc2042233980233556"></a></p>
-<h2 id="59-conclusao">5.9. <span style="color: #4f81bd">Conclusão</span></h2>
-<p>Os scripts desta secção demonstraram que o objeto literal do JavaScript é semelhante ao objeto de instância de classe nas linguagens orientadas para objetos. É possível definir propriedades, métodos e getters/setters nele. Trata-se de um objeto dinâmico cujas propriedades podem ser definidas em tempo de execução. Comporta-se, então, como um dicionário cujos elementos podem ser de qualquer tipo, incluindo o tipo <strong>[função]</strong>.</p>
+<p><span id="refheadingtoc2042233980233556" name="refheadingtoc2042233980233556" class="odt-bookmark-anchor"></span></p>
+<h2 id="59-conclusion">5.9. <span style="color: #4f81bd">Conclusion</span></h2>
+<p>Os scripts desta secção demonstraram que o objeto literal do JavaScript é semelhante ao objeto de instância de classe das linguagens orientadas para objetos. É possível definir nele propriedades, métodos e getters/setters. Trata-se de um objeto dinâmico cujas propriedades podem ser definidas em tempo de execução. Comporta-se, assim, como um dicionário cujos elementos podem ser de qualquer tipo, nomeadamente do tipo <strong>[fonction]</strong>.</p>
 
 
 

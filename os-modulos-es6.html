@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-ecmascript6-oct-2019/modulos-es6.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-ecmascript6-oct-2019/os-modulos-es6.html">
       
       
         <link rel="prev" href="erros-e-excecoes.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>10. Módulos ES6 - Introdução à linguagem ECMASCRIPT 6 através de exemplos</title>
+        <title>10. Os módulos ES6 - Introdução à linguagem ECMASCRIPT 6 através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#10-modulos-es6" class="md-skip">
+        <a href="#10-os-modulos-es6" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              10. Módulos ES6
+              10. Os módulos ES6
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurar-um-ambiente-de-desenvolvimento.html" class="md-nav__link">
+      <a href="instalacao-de-um-ambiente-de-trabalho.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configurar um ambiente de desenvolvimento
+    2. Instalação de um ambiente de trabalho
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nocoes-basicas-de-javascript.html" class="md-nav__link">
+      <a href="os-fundamentos-do-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Noções básicas de JavaScript
+    3. Os fundamentos do JavaScript
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tabelas.html" class="md-nav__link">
+      <a href="as-tabelas.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Tabelas
+    4. As tabelas
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="objetos-literais.html" class="md-nav__link">
+      <a href="os-objetos-literais.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Objetos literais
+    5. Os objetos literais
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strings.html" class="md-nav__link">
+      <a href="as-cadeias-de-caracteres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Strings
+    6. As cadeias de caracteres
   
 
     
@@ -562,7 +564,7 @@
   <span class="md-ellipsis">
     
   
-    10. Módulos ES6
+    10. Os módulos ES6
   
 
     
@@ -573,14 +575,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="modulos-es6.html" class="md-nav__link md-nav__link--active">
+      <a href="os-modulos-es6.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Módulos ES6
+    10. Os módulos ES6
   
 
     
@@ -680,14 +682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funcoes-http-do-javascript.html" class="md-nav__link">
+      <a href="as-funcoes-http-em-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Funções HTTP do JavaScript
+    12. As funções HTTP em JavaScript
   
 
     
@@ -707,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classes.html" class="md-nav__link">
+      <a href="as-classes.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Classes
+    13. As classes
   
 
     
@@ -774,15 +776,15 @@
   
 
 
-<p><a id="refheadingtoc225368640539168"></a></p>
-<h1 id="10-modulos-es6">10. <span style="color: #365f91">Módulos ES6</span></h1>
-<p><img src="images/10000000000000FC0000013E566BAA86.png" width="101" height="127" style="width:2.671cm;height:3.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FC0000013E566BAA86.png" /></p>
-<p>Os módulos ES6 permitem-lhe criar aplicações JavaScript estruturadas em módulos independentes e reutilizáveis.</p>
-<p><a id="refheadingtoc225370640539168"></a></p>
+<p><span id="refheadingtoc225368640539168" name="refheadingtoc225368640539168" class="odt-bookmark-anchor"></span></p>
+<h1 id="10-os-modulos-es6">10. <span style="color: #365f91">Os módulos ES6</span></h1>
+<p><img src="images/10000000000000FC0000013E566BAA86.png" width="101" height="127" style="width:2.671cm;height:3.373cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FC0000013E566BAA86.png" /></p>
+<p>Os módulos ES6 permitem criar aplicações JavaScript estruturadas em módulos independentes e reutilizáveis.</p>
+<p><span id="refheadingtoc225370640539168" name="refheadingtoc225370640539168" class="odt-bookmark-anchor"></span></p>
 <h2 id="101-scripts-import-01-export-01">10.1. <span style="color: #4f81bd">scripts [import-01, export-01]</span></h2>
-<p>O script <strong>[import-01]</strong> utilizará o módulo <strong>[export-01]</strong>. Isto é definido da seguinte forma:</p>
+<p>O script <strong>[import-01]</strong> irá utilizar o módulo <strong>[export-01]</strong>. Este está definido da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">// export par défaut d&#x27;un objet non nommé</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// exportação por predefinição de um objeto sem nome</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  data: 2,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  do() {</span></span>
@@ -793,29 +795,29 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>As linhas <b>[2–7] </b>definem um objeto sem nome com as propriedades <b>[data, do]</b>;
+  <li>as linhas <b>[2-7] </b>definem um objeto sem nome com as propriedades <b>[data, do]</b>;
   </li>
-  <li>Linha 2: A instrução<b> [export default] </b>exporta este objeto. Por conseguinte, pode ser importado;
+  <li>linha 2: a instrução <b>[export default] </b>exporta este objeto. Assim, este poderá ser importado;
   </li>
 </ul>
 
 <p>O módulo <strong>[export-01]</strong> é utilizado pelo script <strong>[import-01]</strong> da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// import d&#x27;un objet exporté par défaut</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importação de um objeto exportado por predefinição</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> export01 </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./export-01&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// utilisation de cet objet</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilização deste objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">export01.do();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on peut importer un export par défaut sous n&#x27;importe quel nom</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// é possível importar uma exportação por predefinição com qualquer nome</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> data </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./export-01&#x27;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(data.data);</span></span>
 </code></pre></div>
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>As linhas 3 e 7 importam o objeto exportado por padrão do módulo<b> [export-01] </b>com dois nomes diferentes;
+  <li>as linhas 3 e 7 importam o objeto exportado por predefinição do módulo <b>[export-01] </b>com dois nomes diferentes;
   </li>
-  <li>Uma vez importado, o objeto pode ser utilizado como se tivesse sido definido localmente no script;
+  <li>uma vez importado um objeto, este pode ser utilizado como se tivesse sido definido localmente no script;
   </li>
 </ul>
 
@@ -826,35 +828,35 @@
 <span class="odt-code-line"><span class="odt-code-line-content">2</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc225372640539168"></a></p>
+<p><span id="refheadingtoc225372640539168" name="refheadingtoc225372640539168" class="odt-bookmark-anchor"></span></p>
 <h2 id="102-scripts-import-02-export-02">10.2. <span style="color: #4f81bd">scripts [import-02, export-02]</span></h2>
-<p>Estes scripts demonstram a exportação de um objeto nomeado.</p>
+<p>Estes scripts mostram a exportação de um objeto com nome.</p>
 <p>O script <strong>[export-02]</strong> é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">// export par défaut d&#x27;un objet nommé</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// exportação por predefinição de um objeto com nome</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> data = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  data: 2,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  do() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#0000ff">this</span><span style="color:#000000">.data);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// export</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// exportação</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> data;</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 9: exportamos o objeto<b> [data]</b>;
+  <li>linha 9: exporta-se o objeto <b>[data]</b>;
   </li>
 </ul>
 
-<p>O facto de o objeto exportado ter ou não um nome não afeta a operação de importação. O script <strong>[import-02]</strong> é o seguinte:</p>
+<p>O facto de o objeto exportado ter ou não um nome não altera a operação de importação. O script <strong>[import-02]</strong> é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// import d&#x27;un objet exporté par défaut</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importação de um objeto exportado por predefinição</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> module1 </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./export-02&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// utilisation de cet objet</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilização deste objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">module1.do();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on peut importer un export par défaut sous n&#x27;importe quel nom</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// é possível importar uma exportação por predefinição com qualquer nome</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> module2 </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./export-02&#x27;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(module2.data);</span></span>
 </code></pre></div>
@@ -866,20 +868,20 @@
 <span class="odt-code-line"><span class="odt-code-line-content">2</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc225374640539168"></a></p>
+<p><span id="refheadingtoc225374640539168" name="refheadingtoc225374640539168" class="odt-bookmark-anchor"></span></p>
 <h2 id="103-scripts-import-03-export-03">10.3. <span style="color: #4f81bd">scripts [import-03, export-03]</span></h2>
 <p>Um módulo pode exportar vários elementos.</p>
 <p>O script <strong>[export-03]</strong> é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
-<span class="odt-code-line"><span class="odt-code-line-content">// multi-exports</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// object export</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// exportações múltiplas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// exportação de objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> data = {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  data: 2,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  do() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#0000ff">this</span><span style="color:#000000">.data);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// export function</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// função de exportação</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> { data };</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomething() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;doSomething&quot;</span><span style="color:#000000">);</span></span></span>
@@ -889,29 +891,29 @@
 
 <p><strong>Comentários</strong></p>
 <ul>
-  <li>Linhas 10 e 14: exportação de dois elementos. Um elemento é exportado utilizando a sintaxe <b>[export {elemento}]</b>;
+  <li>linhas 10 e 14: exportação de dois elementos. A exportação de um elemento é feita com a sintaxe <b>[export {élément}]</b>;
   </li>
 </ul>
 
 <p>O script <strong>[import-03]</strong> utiliza o módulo <strong>[export-03]</strong> da seguinte forma:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">// import d&#x27;un module [export03]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importação de um módulo [export03]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> {data, doSomething} </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./export-03&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// utilisation des imports</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilização das importações</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">data.do();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomething();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// autre écriture</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// outra forma de escrita</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> * </span><span style="color:#0000ff">as</span><span style="color:#000000"> module </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./export-03&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// utilisation de l&#x27;import</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilização da importação</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(module.data);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">module.doSomething();</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 3: <b>as [importações] </b>são feitas utilizando os nomes exatos dos objetos exportados;
+  <li>linha 3: os <b>[imports] </b>são criados com os nomes exatos dos objetos exportados;
   </li>
-  <li>linha 8: pode importar todos os objetos exportados para um objeto com nome (aqui <b>[módulo]</b>);
+  <li>linha 8: é possível importar todos os objetos exportados para um objeto com nome (neste caso, <b>[module]</b>);
   </li>
 </ul>
 
